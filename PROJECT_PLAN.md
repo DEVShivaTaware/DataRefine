@@ -130,7 +130,7 @@ Build a secure, reproducible ETL and analysis project using the UCI Online Retai
 
 **Accepted when:** public documentation matches generated reports; workflow and dependency configuration validate locally; synthetic tests and local checks pass; publication blockers are recorded; no files are staged, committed, pushed, or released.
 
-**Current state:** Documentation and workflow preparation are complete locally. The owner approved the MIT source-code license and supplied the 2026 copyright holder; the UCI dataset remains CC BY 4.0. Remote CI, repository creation, public author metadata, commit, push, and release remain pending. See `docs/PUBLICATION_CHECKLIST.md` and `reports/quality/publication_readiness.json` for the local assessment.
+**Current state:** Documentation and workflow preparation are complete locally. The owner approved the MIT source-code license and supplied the 2026 copyright holder; the UCI dataset remains CC BY 4.0. At Phase 9, repository creation and hosted checks were still pending. See `docs/PUBLICATION_CHECKLIST.md` and `reports/quality/publication_readiness.json` for the local assessment.
 
 ### Phase 10 — Desktop foundation
 
@@ -225,11 +225,12 @@ The [one-directory build](docs/WINDOWS_BUILD.md) includes the native desktop app
 
 ## Remaining roadmap
 
-Each phase requires separate approval. Phase 23 covers local repository preparation only.
+Each phase requires separate approval. See the [documentation index](docs/README.md) for current guidance.
 
 | Phase | Scope and acceptance |
 | --- | --- |
-| 23 | [Private repository preparation](docs/PUBLICATION_CHECKLIST.md). Local inventory prepared. Staging, commits, remote creation and publication await approval. |
+| 23 | [Repository preparation](docs/PUBLICATION_CHECKLIST.md). Initial private push completed. Phase 23.1 hosted tests passed with a blocking Pillow audit finding. |
+| 24 | Portfolio and documentation review. Source observed publicly accessible. Production and binary distribution remain blocked. |
 
 ## Prerequisites observed during initialization
 

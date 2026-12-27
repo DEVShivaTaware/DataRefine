@@ -179,8 +179,14 @@ def test_symlink_cannot_escape_raw_directory(settings: Settings) -> None:
     except (OSError, NotImplementedError):
         pytest.skip("Creating symlinks is unavailable on this host")
 
-    with pytest.raises(InputValidationError, match="outside"):
+    assert link.is_symlink() and link.resolve(strict=True) == outside.resolve(
+        strict=True
+    )
+    with pytest.raises(
+        InputValidationError, match="^Input links and junctions are not allowed$"
+    ) as error:
         validate_input_file(link, settings.raw_dir, (".xlsx",), 1024)
+    assert error.value.code == "path"
 
 
 def test_failed_conversion_cleans_temporary_csv(settings: Settings) -> None:

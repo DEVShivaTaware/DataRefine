@@ -2,6 +2,12 @@
 
 **BLOCKED for public release.** Phase 22 was explicitly approved for a [local development build](WINDOWS_BUILD.md) and targeted verification only. ICU, libxml2 and ACL findings remain open. The historical Phase 21 decision below predates this local exception. No production migration or public distribution is approved.
 
+## Phase 23.1 hosted dependency blocker
+
+The initial hosted OSV audit flagged Pillow 13.0.0 for CVE-2026-137940. The [Pillow advisory](https://github.com/python-pillow/Pillow/security/advisories/GHSA-rr9w-vmjp-9cg9) identifies 13.1.0 as the fix. [PyPI](https://pypi.org/project/pillow/) listed 13.0.0 as the latest release at review. The affected ImageMath integer division and modulo operations can crash a process. No direct ImageMath usage was found in project Python code. Transitive exposure remains unverified.
+
+Keep the audit blocking. Once a compatible patched wheel is published, update the dependency constraints, verify rendering and export compatibility, and rebuild any affected frozen distribution before release. The earlier clean dependency result below is historical. All existing release restrictions remain in effect.
+
 ## Decision record
 
 | Gate | Evidence and disposition |

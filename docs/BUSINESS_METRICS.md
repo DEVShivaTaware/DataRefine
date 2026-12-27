@@ -26,6 +26,10 @@ Monetary amounts are denominated in pounds sterling (GBP), as specified by the U
 | Customer monetary value | That customer's gross candidate sales, before cancellation adjustment. |
 | Product sales concentration | Each product's qualifying gross divided by overall qualifying gross; cumulative share uses gross descending with stock code as deterministic tie break. |
 
+## Reading the saved results
+
+The [country output](../reports/analysis/country_performance.csv) gives the UK share as 85.6924752657814817%, using £17,179,301.330 of £20,047,619.440 global gross. The [contribution bands](../reports/analysis/customer_contribution_summary.csv) use a smaller denominator of £17,376,362.560 from identifiable purchasers. The [RFM results](../reports/analysis/customer_rfm_segments.csv) cover those same 5,852 buyers and describe history, without predicting churn.
+
 ## Treatment decisions
 
 - `sale_candidate` excludes administrative candidate stock codes by the cleaning precedence. Cancellations are classified before administrative-code screening, so qualifying cancellation candidates can contain such codes. No stored line is changed.

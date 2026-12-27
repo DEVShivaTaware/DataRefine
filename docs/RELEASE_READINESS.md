@@ -1,4 +1,15 @@
-# Phase 21 release decision
+# Release readiness
+
+| Use | Current status |
+| --- | --- |
+| Portfolio and technical review | Source is publicly accessible without security clearance. |
+| Local learning and development | Use trusted inputs in isolation. The local Windows build contains Pillow 13.0.0. |
+| Production | Blocked pending dependency, image, restore and reliability verification. No migration approved. |
+| Public executable or Docker image distribution | Blocked. Native dependency and redistribution reviews remain open. |
+
+The [main workflow](https://github.com/DEVShivaTaware/DataRefine/actions/runs/52137872125) failed only the dependency audit. The [image review](DOCKER_SECURITY_CHECKPOINT.md) leaves ICU, libxml2 and ACL unresolved. The [stability trial](MEMORY_STABILITY.md) stopped short of an hour. Initial million-row publication and append detection did not verify completed post-edit synchronization.
+
+## Historical Phase 21 decision and Phase 22 exception
 
 **BLOCKED for public release.** Phase 22 was explicitly approved for a [local development build](WINDOWS_BUILD.md) and targeted verification only. ICU, libxml2 and ACL findings remain open. The historical Phase 21 decision below predates this local exception. No production migration or public distribution is approved.
 
@@ -8,7 +19,7 @@ The initial hosted OSV audit flagged Pillow 13.0.0 for CVE-2026-137940. The [Pil
 
 Keep the audit blocking. Once a compatible patched wheel is published, update the dependency constraints, verify rendering and export compatibility, and rebuild any affected frozen distribution before release. The earlier clean dependency result below is historical. All existing release restrictions remain in effect.
 
-## Decision record
+## Historical decision record (Phase 21)
 
 | Gate | Evidence and disposition |
 | --- | --- |

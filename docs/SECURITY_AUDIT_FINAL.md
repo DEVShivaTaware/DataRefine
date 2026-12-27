@@ -1,6 +1,6 @@
 # Phase 21 security assessment
 
-**Decision: BLOCKED for distribution.** This is a defensive review of the existing local application, its trust boundaries and the tested workflows. It does not establish universal security. See [threat model](THREAT_MODEL.md) and [release gates](RELEASE_READINESS.md).
+**Historical Phase 21 assessment.** Production use and public executable or image distribution remain blocked. Source is available for review without security clearance. The later hosted Pillow finding supersedes the earlier dependency snapshot. See [current restrictions](RELEASE_READINESS.md). This is a defensive review of the existing local application, its trust boundaries and the tested workflows. It does not establish universal security. See [threat model](THREAT_MODEL.md) and [release gates](RELEASE_READINESS.md).
 
 ## Component inventory and release blocker
 

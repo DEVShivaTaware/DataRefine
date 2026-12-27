@@ -1,25 +1,22 @@
-# Phase 23 private repository checkpoint
+# Source publication and release gates
 
-**Recommendation** — Start with a private repository named `datarefine` and a proposed `main` branch. Keep releases disabled pending review. No publication action is authorized.
+[DataRefine](https://github.com/DEVShivaTaware/DataRefine) was initially pushed privately. The Phase 24 check found public visibility before metadata edits. Visibility was left unchanged. Public source access enables portfolio review and does not establish security clearance.
 
-## Suggested GitHub description
+## Verified repository metadata
 
-Windows desktop and Python CLI for profiling, cleaning and reconciling retail transactions with PostgreSQL, interactive Qt dashboards and reproducible SQL reports.
+Retail ETL and SQL analytics platform built with Python and PostgreSQL, featuring auditable data cleaning, interactive dashboards and reproducible analysis of over one million transactions.
 
-## Suggested topics
+Requested topics include python, data-science, data-engineering, data-analysis, etl, data-cleaning, postgresql, sql, pandas, data-quality, data-visualization, docker, retail-analytics, pytest. Existing relevant topics were retained.
 
-`python` `postgresql` `etl` `data-cleaning` `data-quality` `data-profiling` `exploratory-data-analysis` `sql` `pandas` `pyside6` `qml` `echarts` `docker-compose` `pytest` `pyinstaller`
+## Source review
 
-## Local preparation
+- [x] Retain MIT, UCI CC BY 4.0 attribution and third-party notices.
+- [x] Preserve the [initial file inventory](development/INITIAL_COMMIT_INVENTORY.md) as a historical record. Local snapshots and Phase 9 readiness reports describe earlier states.
+- [x] Confirm hosted [CI](TESTING.md) runs. The dependency gate is failing.
+- [ ] Review each proposed change for credentials, private rows, identifiers, logs, notebook outputs and binaries before staging. Ignore rules do not protect tracked content.
 
-- [x] [README](../README.md) includes architecture, native screenshots, setup and build instructions. The screenshots show retail aggregates from Phase 21.
-- [x] [MIT](../LICENSE) matches [SPDX](https://spdx.org/licenses/MIT.html) with the approved 2026 copyright. [UCI Online Retail II](https://archive.ics.uci.edu/dataset/502/online+retail+ii) by Daqing Chen (2012) retains CC BY 4.0 attribution. Preserve the ECharts license and notice and Windows notice.
-- [x] Review the [initial inventory](INITIAL_COMMIT_INVENTORY.md), notebook outputs and aggregate exports. Retain the historical Phase 9 readiness JSON as dated evidence only.
-- [x] Review [.github workflow](../.github/workflows/ci.yml) with read-only contents, SHA-pinned actions, synthetic PostgreSQL integration and OSV audit including GUI and build dependencies. YAML, shell and embedded Python syntax checked locally. Linux quality jobs omit optional Qt dependencies. The audit skips the editable project itself.
-- [x] Configure [monthly Dependabot updates](../.github/dependabot.yml) for pip, GitHub Actions and [Docker Compose](https://docs.github.com/en/code-security/dependabot/ecosystems-supported-by-dependabot/supported-ecosystems-and-repositories).
+## Separate deployment and distribution gates
 
-## Approval gates
-
-- [ ] Obtain approval before staging even the reviewed files. Compare the proposed index against this inventory and inspect any changes, especially new reports, screenshots and notebook outputs. Ignore rules only protect untracked files.
-- [ ] Obtain explicit permission for commit, private remote creation and push. Check hosted jobs and dependency alerts after authorized upload. Require review before merging changes.
-- [ ] Before broader access, resolve the [image findings](DOCKER_SECURITY_CHECKPOINT.md), including ICU, libxml2 and ACL. Address the [stability and synchronization gaps](../README.md#limitations-licensing-and-author) and confirm third-party redistribution obligations. Public source access and binary distribution each require separate approval.
+- [ ] Resolve [Pillow and container findings](RELEASE_READINESS.md) and verify patched builds.
+- [ ] Complete stability and edited synchronization checks, review native redistribution terms and validate a restore before any deployment decision.
+- [ ] Obtain separate approval for production use and any executable or container distribution.

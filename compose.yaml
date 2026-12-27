@@ -2,7 +2,7 @@ name: ${DATAREFINE_COMPOSE_PROJECT:-datarefine}
 
 services:
   postgres:
-    image: postgres:17.12-bookworm
+    image: postgres:19.0-bookworm
     container_name: ${DATAREFINE_POSTGRES_CONTAINER:-datarefine-postgres}
     restart: unless-stopped
     environment:

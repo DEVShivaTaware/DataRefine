@@ -1,0 +1,91 @@
+{
+  "status": "passed",
+  "project": "datarefine-isolated-94cc79a5",
+  "started_at_utc": "2026-12-19T01:48:36.715099+00:00",
+  "included": {
+    "dataset_download": false,
+    "excel_conversion": true,
+    "docker_image_download": false,
+    "database_setup": true,
+    "dependency_installation": false,
+    "workspace_copy": true
+  },
+  "orchestration_run_id": "e2eb25c973744bb0b197cbc3a94e9d06",
+  "pipeline_duration_seconds": 654.016,
+  "stages": [
+    {
+      "key": "environment",
+      "status": "completed",
+      "duration_seconds": 0.916
+    },
+    {
+      "key": "acquisition",
+      "status": "completed",
+      "duration_seconds": 109.762
+    },
+    {
+      "key": "raw_validation",
+      "status": "completed",
+      "duration_seconds": 1.916
+    },
+    {
+      "key": "profiling",
+      "status": "completed",
+      "duration_seconds": 53.184
+    },
+    {
+      "key": "cleaning",
+      "status": "completed",
+      "duration_seconds": 140.413
+    },
+    {
+      "key": "audit",
+      "status": "completed",
+      "duration_seconds": 116.699
+    },
+    {
+      "key": "database_setup",
+      "status": "completed",
+      "duration_seconds": 13.343
+    },
+    {
+      "key": "database_load",
+      "status": "completed",
+      "duration_seconds": 180.836
+    },
+    {
+      "key": "analysis",
+      "status": "completed",
+      "duration_seconds": 24.634
+    },
+    {
+      "key": "visualization",
+      "status": "completed",
+      "duration_seconds": 7.141
+    },
+    {
+      "key": "final_verification",
+      "status": "completed",
+      "duration_seconds": 5.167
+    }
+  ],
+  "processed_record_count": 1067371,
+  "loaded_record_count": 1067371,
+  "financial_reconciliation_status": "passed",
+  "analytical_query_count": 8,
+  "chart_count": 3,
+  "complete_elapsed_seconds": 661.123,
+  "completed_at_utc": "2026-12-19T01:59:34.213515+00:00",
+  "isolated_cleanup_passed": true,
+  "production_preservation": {
+    "source_sha256": true,
+    "workbook_sha256": true,
+    "processed_sha256": true,
+    "database_run_id": true,
+    "transaction_rows": true,
+    "signed_line_amount": true,
+    "secrets_unchanged": true,
+    "postgres_healthy": true
+  },
+  "separate_database_storage": "datarefine-isolated-94cc79a5_postgres_data"
+}

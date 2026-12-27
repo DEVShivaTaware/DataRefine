@@ -1,0 +1,12 @@
+DataRefine - Local Windows development build
+Copyright (c) 2026 Shivam Balasaheb Taware. MIT license in LICENSE.
+Not cleared for public distribution. No PostgreSQL image or retail dataset included.
+External UCI Online Retail II data is separately licensed under CC BY 4.0.
+Source https://archive.ics.uci.edu/dataset/502/online+retail+ii
+
+Apache ECharts is distributed with its LICENSE and NOTICE under
+datarefine/gui/resources/charts. Python package notices are in the corresponding
+dist-info directories. Qt, PySide6 and Qt WebEngine include components subject
+to their own terms. See https://doc.qt.io/qt-6/licenses-used-in-qt.html and
+https://doc.qt.io/qt-6/qtwebengine-licensing.html.
+Review the complete native redistribution inventory before sharing any build.

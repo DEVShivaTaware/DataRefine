@@ -1,0 +1,227 @@
+{
+  "assessment_date": "2026-12-19",
+  "python": "3.14.4",
+  "pytest": {
+    "passed": 118,
+    "failed": 0,
+    "skipped": 2,
+    "duration_seconds": 35.96,
+    "skip_reasons": [
+      "Windows host denied symlink creation in acquisition test",
+      "Windows host denied symlink creation in path-security test"
+    ]
+  },
+  "coverage": {
+    "pytest_only": {
+      "statements": 3367,
+      "covered_statements": 2799,
+      "statement_percent": 83.13,
+      "branches": 1070,
+      "covered_branches": 704,
+      "branch_percent": 65.79,
+      "combined_tool_percent": 78.95
+    },
+    "tests_plus_warm_production_execution": {
+      "covered_statements": 2958,
+      "statement_percent": 87.85,
+      "covered_branches": 781,
+      "branch_percent": 72.99,
+      "combined_tool_percent": 84.27
+    },
+    "modules": {
+      "src/datarefine/__init__.py": {
+        "statement_percent": 100.0,
+        "branch_percent": 100.0
+      },
+      "src/datarefine/__main__.py": {
+        "statement_percent": 0.0,
+        "branch_percent": 100.0
+      },
+      "src/datarefine/acquisition.py": {
+        "statement_percent": 69.59,
+        "branch_percent": 55.77
+      },
+      "src/datarefine/analysis/__init__.py": {
+        "statement_percent": 100.0,
+        "branch_percent": 100.0
+      },
+      "src/datarefine/analysis/executive.py": {
+        "statement_percent": 87.78,
+        "branch_percent": 70.0
+      },
+      "src/datarefine/analysis/metrics.py": {
+        "statement_percent": 100.0,
+        "branch_percent": 100.0
+      },
+      "src/datarefine/analysis/query_runner.py": {
+        "statement_percent": 76.43,
+        "branch_percent": 55.88
+      },
+      "src/datarefine/analysis/reporting.py": {
+        "statement_percent": 96.43,
+        "branch_percent": 86.36
+      },
+      "src/datarefine/analysis/visualization.py": {
+        "statement_percent": 72.37,
+        "branch_percent": 53.97
+      },
+      "src/datarefine/audit.py": {
+        "statement_percent": 87.87,
+        "branch_percent": 73.19
+      },
+      "src/datarefine/cleaning/__init__.py": {
+        "statement_percent": 100.0,
+        "branch_percent": 100.0
+      },
+      "src/datarefine/cleaning/business_rules.py": {
+        "statement_percent": 94.12,
+        "branch_percent": 92.86
+      },
+      "src/datarefine/cleaning/date_standardization.py": {
+        "statement_percent": 100.0,
+        "branch_percent": 100.0
+      },
+      "src/datarefine/cleaning/duplicates.py": {
+        "statement_percent": 87.5,
+        "branch_percent": 50.0
+      },
+      "src/datarefine/cleaning/missing_values.py": {
+        "statement_percent": 100.0,
+        "branch_percent": 100.0
+      },
+      "src/datarefine/cleaning/models.py": {
+        "statement_percent": 96.0,
+        "branch_percent": 75.0
+      },
+      "src/datarefine/cleaning/numeric_validation.py": {
+        "statement_percent": 89.47,
+        "branch_percent": 100.0
+      },
+      "src/datarefine/cleaning/outliers.py": {
+        "statement_percent": 90.0,
+        "branch_percent": 50.0
+      },
+      "src/datarefine/cleaning/pipeline.py": {
+        "statement_percent": 96.72,
+        "branch_percent": 87.5
+      },
+      "src/datarefine/cleaning/privacy.py": {
+        "statement_percent": 100.0,
+        "branch_percent": 100.0
+      },
+      "src/datarefine/cleaning/text_standardization.py": {
+        "statement_percent": 100.0,
+        "branch_percent": 100.0
+      },
+      "src/datarefine/cli.py": {
+        "statement_percent": 79.66,
+        "branch_percent": 72.22
+      },
+      "src/datarefine/config.py": {
+        "statement_percent": 87.27,
+        "branch_percent": 64.29
+      },
+      "src/datarefine/database/__init__.py": {
+        "statement_percent": 100.0,
+        "branch_percent": 100.0
+      },
+      "src/datarefine/database/configuration.py": {
+        "statement_percent": 90.91,
+        "branch_percent": 75.0
+      },
+      "src/datarefine/database/connection.py": {
+        "statement_percent": 92.86,
+        "branch_percent": 50.0
+      },
+      "src/datarefine/database/docker.py": {
+        "statement_percent": 41.77,
+        "branch_percent": 30.77
+      },
+      "src/datarefine/database/load_validation.py": {
+        "statement_percent": 80.82,
+        "branch_percent": 65.0
+      },
+      "src/datarefine/database/loader.py": {
+        "statement_percent": 87.36,
+        "branch_percent": 67.86
+      },
+      "src/datarefine/database/migrations.py": {
+        "statement_percent": 94.12,
+        "branch_percent": 83.33
+      },
+      "src/datarefine/database/provision.py": {
+        "statement_percent": 0.0,
+        "branch_percent": 0.0
+      },
+      "src/datarefine/database/reconciliation.py": {
+        "statement_percent": 82.54,
+        "branch_percent": 60.0
+      },
+      "src/datarefine/database/staging.py": {
+        "statement_percent": 90.74,
+        "branch_percent": 58.33
+      },
+      "src/datarefine/database/verify.py": {
+        "statement_percent": 81.43,
+        "branch_percent": 65.79
+      },
+      "src/datarefine/pipeline.py": {
+        "statement_percent": 83.39,
+        "branch_percent": 64.77
+      },
+      "src/datarefine/pipeline_models.py": {
+        "statement_percent": 100.0,
+        "branch_percent": 100.0
+      },
+      "src/datarefine/pipeline_state.py": {
+        "statement_percent": 63.64,
+        "branch_percent": 45.0
+      },
+      "src/datarefine/profiling.py": {
+        "statement_percent": 97.62,
+        "branch_percent": 80.0
+      },
+      "src/datarefine/profiling_charts.py": {
+        "statement_percent": 100.0,
+        "branch_percent": 100.0
+      },
+      "src/datarefine/profiling_extended.py": {
+        "statement_percent": 97.12,
+        "branch_percent": 88.24
+      },
+      "src/datarefine/quality_assessment.py": {
+        "statement_percent": 100.0,
+        "branch_percent": 100.0
+      },
+      "src/datarefine/validation.py": {
+        "statement_percent": 93.65,
+        "branch_percent": 87.5
+      }
+    },
+    "gaps": [
+      "acquisition failure paths",
+      "Docker/bootstrap provisioning",
+      "visualization edge paths",
+      "pipeline-state failure branches"
+    ]
+  },
+  "checks": {
+    "ruff": "passed",
+    "pip_check": "passed",
+    "compileall": "passed",
+    "doctor": "passed",
+    "dry_run": "passed",
+    "status": "passed",
+    "production_database_integrity": "passed",
+    "isolated_cold_run": "passed",
+    "real_windows_symlink_tests": "skipped_environment",
+    "docker_image_vulnerability_scan": "unverified_login_required"
+  },
+  "cold_run_seconds": 661.123,
+  "warm_run_seconds": 20.732,
+  "limitations": [
+    "Pytest-only statement coverage is below 85 percent",
+    "Real symlink creation unavailable on host",
+    "Container scan requires Docker ID login"
+  ]
+}

@@ -1,0 +1,81 @@
+# Python caches, environments, and tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+reports/quality/coverage_*.json
+reports/quality/.coverage*
+htmlcov/
+coverage.xml
+*.egg-info/
+build/
+dist/
+*.exe
+*.msi
+*.msix
+*.pfx
+*.p12
+*.key
+*.pem
+*.dump
+*.backup
+*.tmp
+*.local
+/reports/pipeline/stage_cache.json
+
+# Local configuration and credentials
+.env
+.env.*
+!/.env.example
+
+# Jupyter and editor state
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Original and generated data; keep local copies outside version control
+data/raw/*
+!data/raw/.gitkeep
+data/interim/
+data/processed/*
+!data/processed/.gitkeep
+data/rejected/*
+!data/rejected/.gitkeep
+
+# Generated outputs and logs
+outputs/
+logs/*
+!logs/.gitkeep
+*.log
+
+# Local database volumes
+postgres_data/
+pgdata/
+postgres-data/
+*_postgres_data/
+data/postgres/
+datarefine-isolated-*/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Keep imported tables private except reviewed aggregate exports
+*.xlsx
+*.xls
+*.csv
+!/reports/analysis/country_performance.csv
+!/reports/analysis/customer_contribution_summary.csv
+!/reports/analysis/customer_rfm_segments.csv
+!/reports/analysis/monthly_growth.csv
+!/reports/analysis/monthly_sales_performance.csv
+!/reports/analysis/product_cancellation_analysis.csv
+!/reports/analysis/product_performance.csv
+!/reports/analysis/product_sales_concentration.csv
+!/reports/quality/before_after_comparison.csv
+!/reports/quality/cleaning_log.csv

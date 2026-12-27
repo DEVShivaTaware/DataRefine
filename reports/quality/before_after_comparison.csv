@@ -1,0 +1,12 @@
+metric,raw_value,processed_value,absolute_change,percentage_change,denominator,metric_definition,interpretation
+records,1067371,1067371,0,0.00,1067371,Raw rows versus retained processed rows,Quarantine and removal are shown separately
+missing_descriptions,4382,1242,-3140,-71.66,1067371,Blank Description cells in raw versus retained processed records,Some blanks are conservatively recovered
+missing_customer_identifiers,243007,243007,0,0.00,1067371,Blank original Customer ID versus blank customer_key,Missing IDs are intentionally retained
+text_normalization_candidates,247907,0,-247907,-100.00,1067371,Rows changed by documented text normalization in raw versus remaining processed,Normalized values are idempotent
+exact_duplicate_flags,34335,34335,0,0.00,1067371,Original eight-column repeated rows versus retained duplicate flags,Duplicates are intentionally flagged under default policy
+invalid_dates,0,0,0,,1067371,Unparseable raw dates versus retained processed dates,Invalid essential values are quarantined
+invalid_numeric,0,0,0,,1067371,Malformed raw Quantity or Price versus retained processed,Malformed numeric rows are quarantined
+quantity_outliers,116489,116489,0,0.00,1067371,IQR quantity flags before and after retention,Outliers are intentionally retained and flagged
+price_outliers,68105,68105,0,0.00,1067371,IQR price flags before and after retention,Outliers are intentionally retained and flagged
+direct_customer_identifiers,824364,0,-824364,-100.00,1067371,Nonblank raw Customer ID values versus original ID fields in processed output,Direct identifiers are replaced by HMAC keys
+signed_line_amount,19287250.568,19287250.568,0.000,0.00,1067371,Exact raw valid signed amount versus retained signed amount,Difference is allocated to removed and quarantined rows; not final revenue

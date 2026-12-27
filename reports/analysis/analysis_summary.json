@@ -1,0 +1,601 @@
+{
+  "database_run_id": "a1b577f3bd804d29abb4c80ea076380f",
+  "audit_run_id": "c8a0b6754f5d4166a7e47520d9c5b66b",
+  "processed_sha256": "b5c671438fad29b3c877e2d5a8374c6841129c3b37eb346abd2dbe4f9c810c0f",
+  "schema_version": "005_grant_temp_staging.sql",
+  "database_rows": 1067371,
+  "analytical_csv_sha256": {
+    "monthly_sales_performance.csv": "2bd0897057630200bb28846acd7c9af8002128a06492f7bc88f57ac5b8a1a039",
+    "country_performance.csv": "cb07a957e7d40e0626c142cd9e23420c0d0078e025096c5f69c9c4f2201d03d2",
+    "product_performance.csv": "461abfab292d88870f7773958f6e2d954f9f7339d7430bc84d21fece94552a08",
+    "customer_contribution_summary.csv": "43aed5f6e83e91ccc052ad75757764e9c4cfeaa82e2840e0aed3299cbc236d24",
+    "monthly_growth.csv": "04e567c3d782ff7d4a456b19a5deedc875f516719accb988772c470d0cb321a0",
+    "product_cancellation_analysis.csv": "d3dabd6939c760df21d1e133f1ff19a0174d9408c1c8d70e0d41532257e565a0",
+    "customer_rfm_segments.csv": "51c28a606e8510025ff7aee7dba4015a1777f0f8d79d1bda5d94a8899f512304",
+    "product_sales_concentration.csv": "b4252c21cfe92ead7239532699bc9147b638a57ac4fe36c4c12671b09bd45f18"
+  },
+  "validation_status": "passed",
+  "financial_bridge": {
+    "gross_candidate_sales": "20047619.440",
+    "cancellation_value": "1527041.430",
+    "net_candidate_sales": "18520578.010",
+    "total_signed_transaction_amount": "19287250.568",
+    "other_signed_amount": "766672.558",
+    "without_flagged_duplicates_gross": "19582277.830",
+    "without_flagged_duplicates_cancellation": "1462424.180",
+    "without_flagged_duplicates_net": "18119853.650",
+    "flagged_duplicate_lines": 34335
+  },
+  "overall_purchase_invoices": 39513,
+  "overall_average_order_value": "507.3676875964872320502113229",
+  "financial_bridge_by_classification": [
+    {
+      "transaction_type": "ambiguous_event",
+      "line_count": 6050,
+      "flagged_duplicate_lines": 141,
+      "signed_amount": "925348.698",
+      "positive_amount": "925348.698",
+      "negative_amount": "0",
+      "duplicate_signed_amount": "30992.510",
+      "deduplicated_signed_amount": "894356.188",
+      "deduplicated_positive_amount": "894356.188",
+      "deduplicated_negative_amount": "0"
+    },
+    {
+      "transaction_type": "cancellation_candidate",
+      "line_count": 19493,
+      "flagged_duplicate_lines": 390,
+      "signed_amount": "-1527041.430",
+      "positive_amount": "0",
+      "negative_amount": "-1527041.430",
+      "duplicate_signed_amount": "-64617.250",
+      "deduplicated_signed_amount": "-1462424.180",
+      "deduplicated_positive_amount": "0",
+      "deduplicated_negative_amount": "-1462424.180"
+    },
+    {
+      "transaction_type": "negative_price_adjustment",
+      "line_count": 5,
+      "flagged_duplicate_lines": 0,
+      "signed_amount": "-158676.140",
+      "positive_amount": "0",
+      "negative_amount": "-158676.140",
+      "duplicate_signed_amount": "0",
+      "deduplicated_signed_amount": "-158676.140",
+      "deduplicated_positive_amount": "0",
+      "deduplicated_negative_amount": "-158676.140"
+    },
+    {
+      "transaction_type": "sale_candidate",
+      "line_count": 1035621,
+      "flagged_duplicate_lines": 33616,
+      "signed_amount": "20047619.440",
+      "positive_amount": "20047619.440",
+      "negative_amount": "0",
+      "duplicate_signed_amount": "465341.610",
+      "deduplicated_signed_amount": "19582277.830",
+      "deduplicated_positive_amount": "19582277.830",
+      "deduplicated_negative_amount": "0"
+    },
+    {
+      "transaction_type": "zero_price_event",
+      "line_count": 6202,
+      "flagged_duplicate_lines": 188,
+      "signed_amount": "0.000",
+      "positive_amount": "0",
+      "negative_amount": "0",
+      "duplicate_signed_amount": "0.000",
+      "deduplicated_signed_amount": "0.000",
+      "deduplicated_positive_amount": "0",
+      "deduplicated_negative_amount": "0"
+    }
+  ],
+  "eligible_identifiable_customers": 5852,
+  "identifiable_customer_gross": "17376362.560",
+  "best_complete_month": {
+    "month_start": "2011-11-01",
+    "is_partial_month": false,
+    "gross_candidate_sales": "1456671.430",
+    "cancellation_value": "47740.080",
+    "net_candidate_sales": "1408931.350",
+    "total_signed_transaction_amount": "1461756.250",
+    "qualifying_purchase_invoices": 2751,
+    "distinct_purchasing_customers": 1660,
+    "units_sold": 749905,
+    "cancelled_units": 12621,
+    "average_order_value": "529.5061541257724464"
+  },
+  "top_five_countries": [
+    {
+      "country": "United Kingdom",
+      "gross_candidate_sales": "17179301.330",
+      "cancellation_value": "1330091.310",
+      "qualifying_purchase_invoices": 36181,
+      "distinct_purchasing_customers": 5334,
+      "net_candidate_sales": "15849210.020",
+      "average_order_value": "474.8155476631381112",
+      "gross_contribution_pct": "85.6924752657814817",
+      "country_rank": 1
+    },
+    {
+      "country": "EIRE",
+      "gross_candidate_sales": "625298.080",
+      "cancellation_value": "48912.230",
+      "qualifying_purchase_invoices": 581,
+      "distinct_purchasing_customers": 3,
+      "net_candidate_sales": "576385.850",
+      "average_order_value": "1076.2445438898450947",
+      "gross_contribution_pct": "3.1190639959594125",
+      "country_rank": 2
+    },
+    {
+      "country": "Netherlands",
+      "gross_candidate_sales": "549952.660",
+      "cancellation_value": "5707.390",
+      "qualifying_purchase_invoices": 216,
+      "distinct_purchasing_customers": 22,
+      "net_candidate_sales": "544245.270",
+      "average_order_value": "2546.0771296296296296",
+      "gross_contribution_pct": "2.7432317420327089",
+      "country_rank": 3
+    },
+    {
+      "country": "Germany",
+      "gross_candidate_sales": "387426.050",
+      "cancellation_value": "13273.900",
+      "qualifying_purchase_invoices": 753,
+      "distinct_purchasing_customers": 107,
+      "net_candidate_sales": "374152.150",
+      "average_order_value": "514.5100265604249668",
+      "gross_contribution_pct": "1.9325289526744927",
+      "country_rank": 4
+    },
+    {
+      "country": "France",
+      "gross_candidate_sales": "315336.350",
+      "cancellation_value": "28752.800",
+      "qualifying_purchase_invoices": 598,
+      "distinct_purchasing_customers": 93,
+      "net_candidate_sales": "286583.550",
+      "average_order_value": "527.3183110367892977",
+      "gross_contribution_pct": "1.5729366319216203",
+      "country_rank": 5
+    }
+  ],
+  "top_five_products": [
+    {
+      "stock_code": "22423",
+      "reference_description": null,
+      "gross_candidate_sales": "344563.250",
+      "units_sold": 27577,
+      "qualifying_invoice_count": 3918,
+      "cancellation_value": "16749.600",
+      "net_candidate_sales": "327813.650",
+      "product_sales_rank": 1
+    },
+    {
+      "stock_code": "85123A",
+      "reference_description": null,
+      "gross_candidate_sales": "263109.670",
+      "units_sold": 96147,
+      "qualifying_invoice_count": 5365,
+      "cancellation_value": "9389.650",
+      "net_candidate_sales": "253720.020",
+      "product_sales_rank": 2
+    },
+    {
+      "stock_code": "85099B",
+      "reference_description": null,
+      "gross_candidate_sales": "183454.830",
+      "units_sold": 98349,
+      "qualifying_invoice_count": 3989,
+      "cancellation_value": "2176.320",
+      "net_candidate_sales": "181278.510",
+      "product_sales_rank": 3
+    },
+    {
+      "stock_code": "23843",
+      "reference_description": "PAPER CRAFT , LITTLE BIRDIE",
+      "gross_candidate_sales": "168469.600",
+      "units_sold": 80995,
+      "qualifying_invoice_count": 1,
+      "cancellation_value": "168469.600",
+      "net_candidate_sales": "0.000",
+      "product_sales_rank": 4
+    },
+    {
+      "stock_code": "47566",
+      "reference_description": "PARTY BUNTING",
+      "gross_candidate_sales": "149187.050",
+      "units_sold": 28378,
+      "qualifying_invoice_count": 2674,
+      "cancellation_value": "1238.550",
+      "net_candidate_sales": "147948.500",
+      "product_sales_rank": 5
+    }
+  ],
+  "customer_contribution_bands": [
+    {
+      "contribution_band": "top_1_pct",
+      "customer_count": 59,
+      "first_rank": 1,
+      "last_rank": 59,
+      "gross_candidate_sales": "5563838.800",
+      "cancellation_value": "550452.710",
+      "net_candidate_sales": "5013386.090",
+      "qualifying_purchase_invoices": "4701",
+      "average_order_value": "1183.5436715592427143",
+      "earliest_first_purchase_date": "2009-12-01",
+      "latest_recent_purchase_date": "2011-12-09",
+      "customer_gross_contribution_pct": "32.0195828142296773"
+    },
+    {
+      "contribution_band": "next_9_pct",
+      "customer_count": 527,
+      "first_rank": 60,
+      "last_rank": 586,
+      "gross_candidate_sales": "5529805.770",
+      "cancellation_value": "238034.100",
+      "net_candidate_sales": "5291771.670",
+      "qualifying_purchase_invoices": "11004",
+      "average_order_value": "502.5268784078516903",
+      "earliest_first_purchase_date": "2009-12-01",
+      "latest_recent_purchase_date": "2011-12-09",
+      "customer_gross_contribution_pct": "31.8237246196133698"
+    },
+    {
+      "contribution_band": "remaining_90_pct",
+      "customer_count": 5266,
+      "first_rank": 587,
+      "last_rank": 5852,
+      "gross_candidate_sales": "6282717.990",
+      "cancellation_value": "183428.530",
+      "net_candidate_sales": "6099289.460",
+      "qualifying_purchase_invoices": "20888",
+      "average_order_value": "300.7812136154729989",
+      "earliest_first_purchase_date": "2009-12-01",
+      "latest_recent_purchase_date": "2011-12-09",
+      "customer_gross_contribution_pct": "36.1566925661569529"
+    }
+  ],
+  "strongest_comparable_monthly_growth": {
+    "month_start": "2011-05-01",
+    "is_partial_month": false,
+    "gross_candidate_sales": "739963.990",
+    "previous_gross_candidate_sales": "515584.650",
+    "gross_absolute_change": "224379.340",
+    "gross_growth_pct": "43.5193988028929876",
+    "net_candidate_sales": "692761.480",
+    "previous_net_candidate_sales": "470983.150",
+    "net_absolute_change": "221778.330",
+    "net_growth_pct": "47.0883788517699625",
+    "gross_growth_status": "comparable",
+    "net_growth_status": "comparable"
+  },
+  "weakest_comparable_monthly_growth": {
+    "month_start": "2011-01-01",
+    "is_partial_month": false,
+    "gross_candidate_sales": "670829.680",
+    "previous_gross_candidate_sales": "1185063.750",
+    "gross_absolute_change": "-514234.070",
+    "gross_growth_pct": "-43.3929457381512176",
+    "net_candidate_sales": "539465.380",
+    "previous_net_candidate_sales": "1048910.430",
+    "net_absolute_change": "-509445.050",
+    "net_growth_pct": "-48.5689755225334159",
+    "gross_growth_status": "comparable",
+    "net_growth_status": "comparable"
+  },
+  "top_five_product_cancellation_ratios": [
+    {
+      "stock_code": "79323B",
+      "reference_description": null,
+      "qualifying_units_sold": 243,
+      "cancellation_candidate_units": 248,
+      "qualifying_purchase_invoices": 58,
+      "cancellation_candidate_invoices": 51,
+      "cancellation_value": "1557.200",
+      "ambiguous_c_prefix_lines": 0,
+      "cancellation_to_sales_unit_pct": "102.0576131687242798"
+    },
+    {
+      "stock_code": "23843",
+      "reference_description": "PAPER CRAFT , LITTLE BIRDIE",
+      "qualifying_units_sold": 80995,
+      "cancellation_candidate_units": 80995,
+      "qualifying_purchase_invoices": 1,
+      "cancellation_candidate_invoices": 1,
+      "cancellation_value": "168469.600",
+      "ambiguous_c_prefix_lines": 0,
+      "cancellation_to_sales_unit_pct": "100.0000000000000000"
+    },
+    {
+      "stock_code": "20715",
+      "reference_description": "LITTLE FLOWER SHOPPER BAG",
+      "qualifying_units_sold": 400,
+      "cancellation_candidate_units": 400,
+      "qualifying_purchase_invoices": 1,
+      "cancellation_candidate_invoices": 1,
+      "cancellation_value": "424.000",
+      "ambiguous_c_prefix_lines": 0,
+      "cancellation_to_sales_unit_pct": "100.0000000000000000"
+    },
+    {
+      "stock_code": "23166",
+      "reference_description": "MEDIUM CERAMIC TOP STORAGE JAR",
+      "qualifying_units_sold": 78033,
+      "cancellation_candidate_units": 74494,
+      "qualifying_purchase_invoices": 247,
+      "cancellation_candidate_invoices": 10,
+      "cancellation_value": "77479.640",
+      "ambiguous_c_prefix_lines": 0,
+      "cancellation_to_sales_unit_pct": "95.4647392769725629"
+    },
+    {
+      "stock_code": "72045D",
+      "reference_description": "ROSES ON BLUE TEACUP CANDLE",
+      "qualifying_units_sold": 539,
+      "cancellation_candidate_units": 504,
+      "qualifying_purchase_invoices": 6,
+      "cancellation_candidate_invoices": 1,
+      "cancellation_value": "851.760",
+      "ambiguous_c_prefix_lines": 0,
+      "cancellation_to_sales_unit_pct": "93.5064935064935065"
+    }
+  ],
+  "minimum_sales_units_for_cancellation_ratio": 100,
+  "rfm_segments": [
+    {
+      "segment": "Champions",
+      "reference_date": "2011-12-10",
+      "customer_count": 1328,
+      "min_recency_days": 1,
+      "max_recency_days": 58,
+      "total_purchase_invoices": "21964",
+      "gross_candidate_sales": "11912144.050",
+      "average_customer_monetary": "8969.9879894578313253"
+    },
+    {
+      "segment": "At-risk customers",
+      "reference_date": "2011-12-10",
+      "customer_count": 1312,
+      "min_recency_days": 187,
+      "max_recency_days": 739,
+      "total_purchase_invoices": "5008",
+      "gross_candidate_sales": "2031144.970",
+      "average_customer_monetary": "1548.1287881097560976"
+    },
+    {
+      "segment": "Inactive customers",
+      "reference_date": "2011-12-10",
+      "customer_count": 1033,
+      "min_recency_days": 187,
+      "max_recency_days": 739,
+      "total_purchase_invoices": "1033",
+      "gross_candidate_sales": "240200.720",
+      "average_customer_monetary": "232.5273184898354308"
+    },
+    {
+      "segment": "Loyal customers",
+      "reference_date": "2011-12-10",
+      "customer_count": 842,
+      "min_recency_days": 1,
+      "max_recency_days": 186,
+      "total_purchase_invoices": "5991",
+      "gross_candidate_sales": "2058432.320",
+      "average_customer_monetary": "2444.6939667458432304"
+    },
+    {
+      "segment": "Potential loyalists",
+      "reference_date": "2011-12-10",
+      "customer_count": 757,
+      "min_recency_days": 1,
+      "max_recency_days": 58,
+      "total_purchase_invoices": "1530",
+      "gross_candidate_sales": "693882.440",
+      "average_customer_monetary": "916.6214531043593131"
+    },
+    {
+      "segment": "Other customers",
+      "reference_date": "2011-12-10",
+      "customer_count": 580,
+      "min_recency_days": 59,
+      "max_recency_days": 186,
+      "total_purchase_invoices": "1067",
+      "gross_candidate_sales": "440558.060",
+      "average_customer_monetary": "759.5828620689655172"
+    }
+  ],
+  "product_concentration_thresholds": {
+    "products_to_50_pct": 284,
+    "products_to_80_pct": 1035,
+    "products_to_90_pct": 1695
+  },
+  "products_with_qualifying_sales": 4873,
+  "query_durations_seconds": {
+    "01_monthly_sales_performance": 1.86,
+    "02_country_performance": 1.998,
+    "03_product_performance": 5.24,
+    "04_customer_contribution": 1.003,
+    "05_monthly_growth": 0.232,
+    "06_product_cancellation_analysis": 4.706,
+    "07_customer_rfm_segmentation": 0.922,
+    "08_product_sales_concentration": 0.209
+  },
+  "explain_analyze": {
+    "01_monthly_sales_performance": {
+      "execution_ms": 2041.621,
+      "planning_ms": 0.726,
+      "nodes": [
+        {
+          "node_type": "Merge Join",
+          "estimated_rows": 109300,
+          "actual_rows": 25,
+          "relation": null
+        },
+        {
+          "node_type": "Sort",
+          "estimated_rows": 1000,
+          "actual_rows": 25,
+          "relation": null
+        },
+        {
+          "node_type": "Result",
+          "estimated_rows": 1000,
+          "actual_rows": 25,
+          "relation": null
+        },
+        {
+          "node_type": "ProjectSet",
+          "estimated_rows": 1000,
+          "actual_rows": 25,
+          "relation": null
+        },
+        {
+          "node_type": "Result",
+          "estimated_rows": 1,
+          "actual_rows": 1,
+          "relation": null
+        },
+        {
+          "node_type": "Limit",
+          "estimated_rows": 1,
+          "actual_rows": 1,
+          "relation": null
+        },
+        {
+          "node_type": "Index Only Scan",
+          "estimated_rows": 1067369,
+          "actual_rows": 1,
+          "relation": "transaction_items"
+        },
+        {
+          "node_type": "Limit",
+          "estimated_rows": 1,
+          "actual_rows": 1,
+          "relation": null
+        },
+        {
+          "node_type": "Index Only Scan",
+          "estimated_rows": 1067369,
+          "actual_rows": 1,
+          "relation": "transaction_items"
+        },
+        {
+          "node_type": "Aggregate",
+          "estimated_rows": 21860,
+          "actual_rows": 25,
+          "relation": null
+        },
+        {
+          "node_type": "Gather Merge",
+          "estimated_rows": 1067369,
+          "actual_rows": 1067371,
+          "relation": null
+        },
+        {
+          "node_type": "Sort",
+          "estimated_rows": 444737,
+          "actual_rows": 355790,
+          "relation": null
+        },
+        {
+          "node_type": "Hash Join",
+          "estimated_rows": 444737,
+          "actual_rows": 355790,
+          "relation": null
+        },
+        {
+          "node_type": "Seq Scan",
+          "estimated_rows": 444737,
+          "actual_rows": 355790,
+          "relation": "transaction_items"
+        },
+        {
+          "node_type": "Hash",
+          "estimated_rows": 53628,
+          "actual_rows": 53628,
+          "relation": null
+        },
+        {
+          "node_type": "Seq Scan",
+          "estimated_rows": 53628,
+          "actual_rows": 53628,
+          "relation": "invoices"
+        }
+      ]
+    },
+    "03_product_performance": {
+      "execution_ms": 4894.442,
+      "planning_ms": 0.439,
+      "nodes": [
+        {
+          "node_type": "Incremental Sort",
+          "estimated_rows": 5304,
+          "actual_rows": 5304,
+          "relation": null
+        },
+        {
+          "node_type": "WindowAgg",
+          "estimated_rows": 5304,
+          "actual_rows": 5304,
+          "relation": null
+        },
+        {
+          "node_type": "Sort",
+          "estimated_rows": 5304,
+          "actual_rows": 5304,
+          "relation": null
+        },
+        {
+          "node_type": "Subquery Scan",
+          "estimated_rows": 5304,
+          "actual_rows": 5304,
+          "relation": null
+        },
+        {
+          "node_type": "Aggregate",
+          "estimated_rows": 5304,
+          "actual_rows": 5304,
+          "relation": null
+        },
+        {
+          "node_type": "Incremental Sort",
+          "estimated_rows": 1067369,
+          "actual_rows": 1067371,
+          "relation": null
+        },
+        {
+          "node_type": "Merge Join",
+          "estimated_rows": 1067369,
+          "actual_rows": 1067371,
+          "relation": null
+        },
+        {
+          "node_type": "Index Scan",
+          "estimated_rows": 5304,
+          "actual_rows": 5304,
+          "relation": "products"
+        },
+        {
+          "node_type": "Index Scan",
+          "estimated_rows": 1067369,
+          "actual_rows": 1067371,
+          "relation": "transaction_items"
+        }
+      ]
+    }
+  },
+  "outputs": [
+    "monthly_sales_performance.csv",
+    "country_performance.csv",
+    "product_performance.csv",
+    "customer_contribution_summary.csv",
+    "monthly_growth.csv",
+    "product_cancellation_analysis.csv",
+    "customer_rfm_segments.csv",
+    "product_sales_concentration.csv",
+    "analysis_summary.json",
+    "sql_findings.md"
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "currency": "GBP",
+  "currency_note": "Monetary amounts are denominated in pounds sterling (GBP), as specified by the UCI Online Retail II dataset documentation. Original price values are preserved without currency conversion. Candidate sales and cancellation metrics are analytical classifications and should not be interpreted as audited accounting revenue.",
+  "visualization_run_id": "c4e8c1be1e154862b9f4e40e1be33df9",
+  "analysis_run_id": "6982620174633c6bde153c8166f844ab7caa0ef43cbda894240ab6cb426c6b7f",
+  "analysis_run_id_definition": "SHA-256 of the validated analysis_summary.json bytes",
+  "database_loading_run_id": "a1b577f3bd804d29abb4c80ea076380f",
+  "audit_run_id": "c8a0b6754f5d4166a7e47520d9c5b66b",
+  "processed_sha256": "b5c671438fad29b3c877e2d5a8374c6841129c3b37eb346abd2dbe4f9c810c0f",
+  "analytical_input_sha256": {
+    "monthly_sales_performance.csv": "2bd0897057630200bb28846acd7c9af8002128a06492f7bc88f57ac5b8a1a039",
+    "country_performance.csv": "cb07a957e7d40e0626c142cd9e23420c0d0078e025096c5f69c9c4f2201d03d2",
+    "product_performance.csv": "461abfab292d88870f7773958f6e2d954f9f7339d7430bc84d21fece94552a08",
+    "customer_contribution_summary.csv": "43aed5f6e83e91ccc052ad75757764e9c4cfeaa82e2840e0aed3299cbc236d24",
+    "monthly_growth.csv": "04e567c3d782ff7d4a456b19a5deedc875f516719accb988772c470d0cb321a0",
+    "product_cancellation_analysis.csv": "d3dabd6939c760df21d1e133f1ff19a0174d9408c1c8d70e0d41532257e565a0",
+    "customer_rfm_segments.csv": "51c28a606e8510025ff7aee7dba4015a1777f0f8d79d1bda5d94a8899f512304",
+    "product_sales_concentration.csv": "b4252c21cfe92ead7239532699bc9147b638a57ac4fe36c4c12671b09bd45f18"
+  },
+  "charts": {
+    "monthly_sales_performance": {
+      "description": "Monthly gross, cancellation, and net candidate sales",
+      "facts": {
+        "best_complete_month": "2011-11-01",
+        "best_complete_gross": "1456671.430"
+      },
+      "duration_seconds": 0.568,
+      "png": "monthly_sales_performance.png",
+      "svg": "monthly_sales_performance.svg",
+      "png_sha256": "60990329bad955ea9d968157f28558fb9ffa17912ee912ee4d4fed3c306e335e",
+      "svg_sha256": "2a99d216e72eab4aaf220d78a400484177b0fe1729325afdf38732cce0af40ad",
+      "dimensions_px": [
+        3600,
+        1860
+      ],
+      "png_dpi": [
+        300,
+        300
+      ]
+    },
+    "top_10_product_performance": {
+      "description": "Gross versus net candidate sales for ten leading stock codes",
+      "stock_codes": [
+        "22423",
+        "85123A",
+        "85099B",
+        "23843",
+        "47566",
+        "84879",
+        "22086",
+        "79321",
+        "23166",
+        "22197"
+      ],
+      "duration_seconds": 0.624,
+      "png": "top_10_product_performance.png",
+      "svg": "top_10_product_performance.svg",
+      "png_sha256": "6a844d06618bec332a33407b706953ce56723482965d6d40442de1a2ca201ee1",
+      "svg_sha256": "b826dba8b56dfb5f564261a9160acd958ff3b5f73fd9bce68e1e52415376fe9f",
+      "dimensions_px": [
+        3600,
+        2160
+      ],
+      "png_dpi": [
+        300,
+        300
+      ]
+    },
+    "product_sales_concentration": {
+      "description": "Pareto-style cumulative gross candidate sales contribution",
+      "facts": {
+        "product_count": 4873,
+        "gross": "20047619.440",
+        "thresholds": {
+          "50": {
+            "products": 284,
+            "product_pct": "5.828032013133593269033449620"
+          },
+          "80": {
+            "products": 1035,
+            "product_pct": "21.23948286476503180792119844"
+          },
+          "90": {
+            "products": 1695,
+            "product_pct": "34.78350092345577672891442643"
+          }
+        }
+      },
+      "duration_seconds": 0.452,
+      "png": "product_sales_concentration.png",
+      "svg": "product_sales_concentration.svg",
+      "png_sha256": "75fb067b12f1752a23c4e60849691f45850687204a8eb14fdd21f06f7cc8b5c1",
+      "svg_sha256": "08a91de4bc8ae6d825826aa61c93caa4a1eee259e5baf9c89aeeb0beeb6e8e7b",
+      "dimensions_px": [
+        2850,
+        2040
+      ],
+      "png_dpi": [
+        300,
+        300
+      ]
+    }
+  },
+  "executive_reports": {
+    "description": "One-page executive narrative from validated SQL aggregates",
+    "markdown": "executive_findings.md",
+    "markdown_sha256": "ce46b1286c2f01638b9b78e8e75a0d0c98e2a3041273fbda1540c4d28a5b872b",
+    "pdf": "executive_findings.pdf",
+    "pdf_info": {
+      "page_count": 1,
+      "page_size_points": [
+        595.44,
+        841.68
+      ],
+      "sha256": "717f8ff8d3afd595792721394a676cf0800f922c078703da961998e7519fc89e"
+    },
+    "duration_seconds": 1.045
+  },
+  "metric_definitions": {
+    "gross_candidate_sales": "Positive sale_candidate line amounts",
+    "cancellation_value": "Absolute negative cancellation_candidate line amounts; not matched returns",
+    "net_candidate_sales": "Gross candidate sales minus cancellation value",
+    "product_concentration": "Cumulative share of qualifying gross by descending stock-code sales"
+  },
+  "validation": {
+    "analysis_csv_checksums": true,
+    "audited_database_identity": true,
+    "monetary_totals": true,
+    "monthly_order": true,
+    "concentration_non_decreasing": true,
+    "pdf_one_page_a4": true,
+    "image_formats_and_resolution": true
+  },
+  "durations_seconds": {
+    "input_validation": 0.939,
+    "monthly_chart": 0.568,
+    "product_chart": 0.624,
+    "concentration_chart": 0.452,
+    "executive_reports": 1.045,
+    "total": 3.648
+  },
+  "remaining_limitations": [
+    "Candidate amounts are not audited accounting revenue.",
+    "Cancellations are not matched to original purchases.",
+    "First and last observed months are partial; missing customer identifiers limit attribution.",
+    "Image metadata and runtime durations can vary between runs; plotted data and ordering are deterministic."
+  ]
+}

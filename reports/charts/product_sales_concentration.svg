@@ -1,0 +1,374 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="684pt" height="489.6pt" viewBox="0 0 684 489.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>DataRefine</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 489.6 
+L 684 489.6 
+L 684 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 82.08 396.576 
+L 649.8 396.576 
+L 649.8 97.92 
+L 82.08 97.92 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 82.08 396.576 
+L 82.08 97.92 
+" clip-path="url(#p88ea2ef1d2)" style="fill: none; stroke: #dfe5ea; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #56677a" x="82.08" y="414.434281" transform="rotate(-0 82.08 414.434281)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <path d="M 195.624 396.576 
+L 195.624 97.92 
+" clip-path="url(#p88ea2ef1d2)" style="fill: none; stroke: #dfe5ea; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #56677a" x="195.624" y="414.434281" transform="rotate(-0 195.624 414.434281)">20</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <path d="M 309.168 396.576 
+L 309.168 97.92 
+" clip-path="url(#p88ea2ef1d2)" style="fill: none; stroke: #dfe5ea; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #56677a" x="309.168" y="414.434281" transform="rotate(-0 309.168 414.434281)">40</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <path d="M 422.712 396.576 
+L 422.712 97.92 
+" clip-path="url(#p88ea2ef1d2)" style="fill: none; stroke: #dfe5ea; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #56677a" x="422.712" y="414.434281" transform="rotate(-0 422.712 414.434281)">60</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <path d="M 536.256 396.576 
+L 536.256 97.92 
+" clip-path="url(#p88ea2ef1d2)" style="fill: none; stroke: #dfe5ea; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #56677a" x="536.256" y="414.434281" transform="rotate(-0 536.256 414.434281)">80</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <path d="M 649.8 396.576 
+L 649.8 97.92 
+" clip-path="url(#p88ea2ef1d2)" style="fill: none; stroke: #dfe5ea; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #56677a" x="649.8" y="414.434281" transform="rotate(-0 649.8 414.434281)">100</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172b4d" x="365.94" y="428.320375" transform="rotate(-0 365.94 428.320375)">Cumulative share of products (%)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_7">
+      <path d="M 82.08 396.576 
+L 649.8 396.576 
+" clip-path="url(#p88ea2ef1d2)" style="fill: none; stroke: #dfe5ea; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #56677a" x="72.58" y="400.755141" transform="rotate(-0 72.58 400.755141)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8">
+      <path d="M 82.08 339.689143 
+L 649.8 339.689143 
+" clip-path="url(#p88ea2ef1d2)" style="fill: none; stroke: #dfe5ea; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #56677a" x="72.58" y="343.868283" transform="rotate(-0 72.58 343.868283)">20</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_9">
+      <path d="M 82.08 282.802286 
+L 649.8 282.802286 
+" clip-path="url(#p88ea2ef1d2)" style="fill: none; stroke: #dfe5ea; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #56677a" x="72.58" y="286.981426" transform="rotate(-0 72.58 286.981426)">40</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_10">
+      <path d="M 82.08 225.915429 
+L 649.8 225.915429 
+" clip-path="url(#p88ea2ef1d2)" style="fill: none; stroke: #dfe5ea; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #56677a" x="72.58" y="230.094569" transform="rotate(-0 72.58 230.094569)">60</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_11">
+      <path d="M 82.08 169.028571 
+L 649.8 169.028571 
+" clip-path="url(#p88ea2ef1d2)" style="fill: none; stroke: #dfe5ea; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #56677a" x="72.58" y="173.207712" transform="rotate(-0 72.58 173.207712)">80</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_12">
+      <path d="M 82.08 112.141714 
+L 649.8 112.141714 
+" clip-path="url(#p88ea2ef1d2)" style="fill: none; stroke: #dfe5ea; stroke-width: 0.8; stroke-linecap: round"/>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #56677a" x="72.58" y="116.320855" transform="rotate(-0 72.58 116.320855)">100</text>
+     </g>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172b4d" x="45.504062" y="247.248" transform="rotate(-90 45.504062 247.248)">Cumulative share of gross candidate sales (%)</text>
+    </g>
+   </g>
+   <g id="line2d_13">
+    <path d="M 82.196503 391.68736 
+L 82.546013 382.961297 
+L 83.012025 376.009119 
+L 84.060554 366.646349 
+L 85.458592 356.092089 
+L 87.20614 344.959699 
+L 89.186694 333.666612 
+L 90.934242 324.88979 
+L 92.798293 316.592301 
+L 94.89535 308.362586 
+L 97.341917 299.653881 
+L 99.67198 292.12059 
+L 102.23505 284.505109 
+L 104.79812 277.542036 
+L 107.827203 270.004702 
+L 110.739782 263.32712 
+L 113.535859 257.50302 
+L 117.147457 250.551694 
+L 120.409546 244.809987 
+L 124.137648 238.679795 
+L 127.050228 234.238954 
+L 131.244342 228.250202 
+L 134.972444 223.319578 
+L 139.283062 217.986188 
+L 143.477176 213.215542 
+L 147.787794 208.686532 
+L 151.865405 204.682439 
+L 156.758539 200.206515 
+L 161.651672 196.050644 
+L 167.243825 191.543703 
+L 172.719475 187.412153 
+L 178.195124 183.573165 
+L 184.486296 179.447755 
+L 190.777468 175.613596 
+L 197.418149 171.843918 
+L 204.175333 168.241593 
+L 211.398531 164.663077 
+L 218.971237 161.164792 
+L 226.543944 157.93041 
+L 234.932173 154.595145 
+L 242.388377 151.849148 
+L 251.592128 148.715345 
+L 260.213363 145.999565 
+L 270.465643 143.024735 
+L 280.368414 140.371255 
+L 291.552719 137.616343 
+L 302.504018 135.147407 
+L 314.387342 132.707755 
+L 326.853183 130.372566 
+L 340.134545 128.11065 
+L 353.765418 126.02745 
+L 367.862302 124.106278 
+L 383.590232 122.186904 
+L 399.667671 120.454349 
+L 416.094619 118.919652 
+L 433.570096 117.508256 
+L 452.560115 116.19425 
+L 470.035592 115.192505 
+L 489.37512 114.317906 
+L 511.044712 113.570536 
+L 535.51038 112.967461 
+L 561.607092 112.549818 
+L 594.11148 112.266008 
+L 634.305077 112.149354 
+L 649.8 112.141714 
+L 649.8 112.141714 
+" clip-path="url(#p88ea2ef1d2)" style="fill: none; stroke: #3a6ea5; stroke-width: 2.7; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 82.08 396.576 
+L 649.8 112.141714 
+" clip-path="url(#p88ea2ef1d2)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #56677a"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 115.166903 254.303028 
+" clip-path="url(#p88ea2ef1d2)" style="fill: none; stroke: #217a72; stroke-width: 1.5; stroke-linecap: round"/>
+    <defs>
+     <path id="m9ec559a143" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #217a72"/>
+    </defs>
+    <g clip-path="url(#p88ea2ef1d2)">
+     <use xlink:href="#m9ec559a143" x="115.166903" y="254.303028" style="fill: #217a72; stroke: #217a72"/>
+    </g>
+   </g>
+   <g id="line2d_16">
+    <path d="M 202.660792 169.02638 
+" clip-path="url(#p88ea2ef1d2)" style="fill: none; stroke: #217a72; stroke-width: 1.5; stroke-linecap: round"/>
+    <g clip-path="url(#p88ea2ef1d2)">
+     <use xlink:href="#m9ec559a143" x="202.660792" y="169.02638" style="fill: #217a72; stroke: #217a72"/>
+    </g>
+   </g>
+   <g id="line2d_17">
+    <path d="M 279.552891 140.580875 
+" clip-path="url(#p88ea2ef1d2)" style="fill: none; stroke: #217a72; stroke-width: 1.5; stroke-linecap: round"/>
+    <g clip-path="url(#p88ea2ef1d2)">
+     <use xlink:href="#m9ec559a143" x="279.552891" y="140.580875" style="fill: #217a72; stroke: #217a72"/>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 82.08 396.576 
+L 82.08 97.92 
+" style="fill: none; stroke: #dfe5ea; stroke-width: 1.25; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 82.08 396.576 
+L 649.8 396.576 
+" style="fill: none; stroke: #dfe5ea; stroke-width: 1.25; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_15">
+    <g id="patch_5">
+     <path d="M 125.166903 285.620762 
+L 212.137841 285.620762 
+Q 214.687841 285.620762 214.687841 283.070762 
+L 214.687841 265.326215 
+Q 214.687841 262.776215 212.137841 262.776215 
+L 125.166903 262.776215 
+Q 122.616903 262.776215 122.616903 265.326215 
+L 122.616903 283.070762 
+Q 122.616903 285.620762 125.166903 285.620762 
+z
+" style="fill: #ffffff; stroke: #dfe5ea; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #172b4d" transform="translate(125.166903 271.784887)">50% sales</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #172b4d" transform="translate(125.166903 281.303028)">284 products (5.8%)</text>
+   </g>
+   <g id="text_16">
+    <g id="patch_6">
+     <path d="M 211.660792 199.344114 
+L 312.149386 199.344114 
+Q 314.699386 199.344114 314.699386 196.794114 
+L 314.699386 179.049567 
+Q 314.699386 176.499567 312.149386 176.499567 
+L 211.660792 176.499567 
+Q 209.110792 176.499567 209.110792 179.049567 
+L 209.110792 196.794114 
+Q 209.110792 199.344114 211.660792 199.344114 
+z
+" style="fill: #ffffff; stroke: #dfe5ea; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #172b4d" transform="translate(211.660792 185.508239)">80% sales</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #172b4d" transform="translate(211.660792 195.02638)">1,035 products (21.2%)</text>
+   </g>
+   <g id="text_17">
+    <g id="patch_7">
+     <path d="M 288.552891 175.898609 
+L 389.041485 175.898609 
+Q 391.591485 175.898609 391.591485 173.348609 
+L 391.591485 155.604062 
+Q 391.591485 153.054062 389.041485 153.054062 
+L 288.552891 153.054062 
+Q 286.002891 153.054062 286.002891 155.604062 
+L 286.002891 173.348609 
+Q 286.002891 175.898609 288.552891 175.898609 
+z
+" style="fill: #ffffff; stroke: #dfe5ea; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #172b4d" transform="translate(288.552891 162.062734)">90% sales</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #172b4d" transform="translate(288.552891 171.580875)">1,695 products (34.8%)</text>
+   </g>
+   <g id="legend_1">
+    <g id="line2d_18">
+     <path d="M 458.583906 364.392406 
+L 469.583906 364.392406 
+L 480.583906 364.392406 
+" style="fill: none; stroke: #3a6ea5; stroke-width: 2.7; stroke-linecap: round"/>
+    </g>
+    <g id="text_18">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172b4d" x="489.383906" y="368.242406" transform="rotate(-0 489.383906 368.242406)">Observed cumulative gross</text>
+    </g>
+    <g id="line2d_19">
+     <path d="M 458.583906 380.538344 
+L 469.583906 380.538344 
+L 480.583906 380.538344 
+" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #56677a"/>
+    </g>
+    <g id="text_19">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172b4d" x="489.383906" y="384.388344" transform="rotate(-0 489.383906 384.388344)">Equal contribution</text>
+    </g>
+   </g>
+  </g>
+  <g id="text_20">
+   <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172b4d" x="82.08" y="34.272" transform="rotate(-0 82.08 34.272)">Product sales concentration</text>
+  </g>
+  <g id="text_21">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #56677a" x="82.08" y="61.2" transform="rotate(-0 82.08 61.2)">4,873 products with qualifying sales | ranked by gross candidate sales</text>
+  </g>
+  <g id="text_22">
+   <text style="font-size: 8.7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #56677a" x="82.08" y="467.568" transform="rotate(-0 82.08 467.568)">Share of gross candidate sales in GBP (£) by observed stock-code rank. No 80/20 rule is assumed.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p88ea2ef1d2">
+   <rect x="82.08" y="97.92" width="567.72" height="298.656"/>
+  </clipPath>
+ </defs>
+</svg>

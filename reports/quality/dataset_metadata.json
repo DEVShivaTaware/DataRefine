@@ -1,0 +1,35 @@
+{
+  "dataset_name": "UCI Online Retail II",
+  "official_source_url": "https://archive.ics.uci.edu/dataset/502/online+retail+ii",
+  "license": "CC BY 4.0",
+  "acquisition_timestamp": "2026-12-18T02:33:13.801455+00:00",
+  "acquisition_method": "existing_local_file",
+  "original_filename": "online_retail_II.xlsx",
+  "original_file_size_bytes": 45622278,
+  "original_sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+  "worksheet_names": [
+    "Year 2009-2010",
+    "Year 2010-2011"
+  ],
+  "record_count_per_worksheet": {
+    "Year 2009-2010": 525461,
+    "Year 2010-2011": 541910
+  },
+  "combined_record_count": 1067371,
+  "column_count": 8,
+  "column_names": [
+    "Invoice",
+    "StockCode",
+    "Description",
+    "Quantity",
+    "InvoiceDate",
+    "Price",
+    "Customer ID",
+    "Country"
+  ],
+  "generated_csv_filename": "online_retail_ii.csv",
+  "generated_csv_file_size_bytes": 93181428,
+  "generated_csv_sha256": "05086ff204eaa3333090a82e6a02cd3eee881ebbb0264eff4a8730cdf81b3dd1",
+  "conversion_duration_seconds": 126.213,
+  "conversion_status": "success"
+}

@@ -1,0 +1,3 @@
+# Report manifests use hashes of the original bytes across checkouts.
+reports/** -text
+src/datarefine/gui/resources/charts/echarts.min.js -text

@@ -1,0 +1,96 @@
+{
+  "generated_at_utc": "2026-12-18T06:53:24.812492+00:00",
+  "outcome": "already_loaded",
+  "run_id": "a1b577f3bd804d29abb4c80ea076380f",
+  "cleaning_run_id": "8c6dc4f975224a61ab8b742d7b34f5f1",
+  "audit_run_id": "c8a0b6754f5d4166a7e47520d9c5b66b",
+  "source_sha256": "05086ff204eaa3333090a82e6a02cd3eee881ebbb0264eff4a8730cdf81b3dd1",
+  "processed_sha256": "b5c671438fad29b3c877e2d5a8374c6841129c3b37eb346abd2dbe4f9c810c0f",
+  "duplicate_policy": "flag",
+  "schema_version": "005_grant_temp_staging.sql",
+  "input_record_count": 1067371,
+  "processed_record_count": 1067371,
+  "loaded_record_count": 1067371,
+  "removed_record_count": 0,
+  "rejected_record_count": 0,
+  "dimension_counts": {
+    "customers": 5942,
+    "products": 5304,
+    "invoices": 53628
+  },
+  "quality_flag_counts": {
+    "missing_customer": 243007,
+    "missing_description": 1242,
+    "description_imputed": 3140,
+    "is_placeholder_description": 122,
+    "is_exact_duplicate": 34335,
+    "has_cancellation_prefix": 19494,
+    "has_negative_quantity": 22950,
+    "has_zero_quantity": 0,
+    "has_zero_price": 6202,
+    "has_negative_price": 5,
+    "is_quantity_outlier": 116489,
+    "is_price_outlier": 68105,
+    "is_administrative_candidate": 7465
+  },
+  "classification_counts": {
+    "ambiguous_event": 6050,
+    "cancellation_candidate": 19493,
+    "negative_price_adjustment": 5,
+    "sale_candidate": 1035621,
+    "zero_price_event": 6202
+  },
+  "financial_reconciliation": {
+    "processed_signed_line_amount": "19287250.568",
+    "database_signed_line_amount": "19287250.568",
+    "difference": "0.000"
+  },
+  "performance_seconds": {
+    "input_validation": 47.93500420008786,
+    "staging_load": 20.439337000017986,
+    "customer_load": 0.0,
+    "product_load": 0.0,
+    "invoice_load": 0.0,
+    "transaction_item_load": 0.0,
+    "reconciliation": 13.175835500005633,
+    "total": 81.80394549993798
+  },
+  "records_per_second": null,
+  "storage_bytes": {
+    "application_table_bytes": 271589376,
+    "application_index_bytes": 257695744,
+    "database_total_bytes": 537556659
+  },
+  "validation": {
+    "audited_input": true,
+    "row_reconciliation": true,
+    "financial_reconciliation": true,
+    "full_field_fidelity": true,
+    "idempotent_skip": true
+  },
+  "remaining_limitations": [
+    "Signed line amount is not final revenue.",
+    "Product reference descriptions are null for conflicting or missing evidence.",
+    "A changed processed dataset requires an explicit replacement or incremental policy."
+  ],
+  "initial_load": {
+    "run_id": "a1b577f3bd804d29abb4c80ea076380f",
+    "processed_sha256": "b5c671438fad29b3c877e2d5a8374c6841129c3b37eb346abd2dbe4f9c810c0f",
+    "performance_seconds": {
+      "input_validation": 49.70484839985147,
+      "staging_load": 19.948838399956003,
+      "customer_load": 0.47018629987724125,
+      "product_load": 2.3802081998437643,
+      "invoice_load": 3.1419446000363678,
+      "transaction_item_load": 74.97557549993508,
+      "reconciliation": 15.324018999934196,
+      "total": 167.135214000009
+    },
+    "records_per_second": 6386.27,
+    "storage_bytes": {
+      "application_table_bytes": 271589376,
+      "application_index_bytes": 257695744,
+      "database_total_bytes": 537441971
+    }
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "audit_run_id": "c8a0b6754f5d4166a7e47520d9c5b66b",
+  "cleaning_run_id": "8c6dc4f975224a61ab8b742d7b34f5f1",
+  "audit_timestamp_utc": "2026-12-18T05:23:04.614366+00:00",
+  "source_sha256": "05086ff204eaa3333090a82e6a02cd3eee881ebbb0264eff4a8730cdf81b3dd1",
+  "processed_sha256": "b5c671438fad29b3c877e2d5a8374c6841129c3b37eb346abd2dbe4f9c810c0f",
+  "rejected_sha256": "5b5772734f5fb5454f4d3503a3fa240dbb758cd1a42a3c3c8fcfff3a5aec06e3",
+  "cleaning_configuration": {
+    "duplicate_policy": "flag",
+    "iqr_multiplier": 1.5
+  },
+  "duplicate_policy": "flag",
+  "row_reconciliation": {
+    "raw": 1067371,
+    "retained": 1067371,
+    "quarantined": 0,
+    "removed": 0,
+    "passed": true
+  },
+  "retention_percentage": "100.00",
+  "unique_affected_record_count": null,
+  "unique_affected_record_count_note": "Not derivable by summing overlapping aggregate operation counts; lineage and derived fields touch all rows.",
+  "operation_count": 14,
+  "transformation_level_counts": {
+    "source_validation": {
+      "rows_affected": 0,
+      "rows_modified": 0,
+      "rows_flagged": 0,
+      "rows_removed": 0,
+      "rows_quarantined": 0
+    },
+    "description_mapping": {
+      "rows_affected": 0,
+      "rows_modified": 0,
+      "rows_flagged": 0,
+      "rows_removed": 0,
+      "rows_quarantined": 0
+    },
+    "lineage": {
+      "rows_affected": 1067371,
+      "rows_modified": 0,
+      "rows_flagged": 0,
+      "rows_removed": 0,
+      "rows_quarantined": 0
+    },
+    "exact_duplicates": {
+      "rows_affected": 34335,
+      "rows_modified": 0,
+      "rows_flagged": 34335,
+      "rows_removed": 0,
+      "rows_quarantined": 0
+    },
+    "essential_validation": {
+      "rows_affected": 0,
+      "rows_modified": 0,
+      "rows_flagged": 0,
+      "rows_removed": 0,
+      "rows_quarantined": 0
+    },
+    "text_standardization": {
+      "rows_affected": 247907,
+      "rows_modified": 247907,
+      "rows_flagged": 0,
+      "rows_removed": 0,
+      "rows_quarantined": 0
+    },
+    "date_standardization": {
+      "rows_affected": 0,
+      "rows_modified": 0,
+      "rows_flagged": 0,
+      "rows_removed": 0,
+      "rows_quarantined": 0
+    },
+    "description_recovery": {
+      "rows_affected": 3140,
+      "rows_modified": 3140,
+      "rows_flagged": 0,
+      "rows_removed": 0,
+      "rows_quarantined": 0
+    },
+    "numeric_validation": {
+      "rows_affected": 1067371,
+      "rows_modified": 0,
+      "rows_flagged": 0,
+      "rows_removed": 0,
+      "rows_quarantined": 0
+    },
+    "business_classification": {
+      "rows_affected": 1067371,
+      "rows_modified": 0,
+      "rows_flagged": 31750,
+      "rows_removed": 0,
+      "rows_quarantined": 0
+    },
+    "outlier_flagging": {
+      "rows_affected": 183909,
+      "rows_modified": 0,
+      "rows_flagged": 183909,
+      "rows_removed": 0,
+      "rows_quarantined": 0
+    },
+    "customer_pseudonymization": {
+      "rows_affected": 824364,
+      "rows_modified": 824364,
+      "rows_flagged": 243007,
+      "rows_removed": 0,
+      "rows_quarantined": 0
+    },
+    "duplicate_policy": {
+      "rows_affected": 0,
+      "rows_modified": 0,
+      "rows_flagged": 34335,
+      "rows_removed": 0,
+      "rows_quarantined": 0
+    },
+    "output_validation": {
+      "rows_affected": 0,
+      "rows_modified": 0,
+      "rows_flagged": 0,
+      "rows_removed": 0,
+      "rows_quarantined": 0
+    }
+  },
+  "missing_values": {
+    "descriptions_before": 4382,
+    "descriptions_after": 1242,
+    "descriptions_recovered": 3140,
+    "missing_customer_after": 243007
+  },
+  "outlier_statistics": {
+    "quantity": 116489,
+    "price": 68105
+  },
+  "transaction_classification_counts": {
+    "sale_candidate": 1035621,
+    "ambiguous_event": 6050,
+    "cancellation_candidate": 19493,
+    "zero_price_event": 6202,
+    "negative_price_adjustment": 5
+  },
+  "financial_reconciliation": {
+    "raw_valid_signed_line_amount": "19287250.568",
+    "processed_signed_line_amount": "19287250.568",
+    "removed_signed_line_amount": "0",
+    "quarantined_signed_line_amount": "0",
+    "difference": "0.000",
+    "raw_malformed_monetary_rows": 0
+  },
+  "duplicate_policy_comparison": {
+    "cleaning_run_id": "8c6dc4f975224a61ab8b742d7b34f5f1",
+    "source_sha256": "05086ff204eaa3333090a82e6a02cd3eee881ebbb0264eff4a8730cdf81b3dd1",
+    "processed_sha256": "b5c671438fad29b3c877e2d5a8374c6841129c3b37eb346abd2dbe4f9c810c0f",
+    "rejected_sha256": "5b5772734f5fb5454f4d3503a3fa240dbb758cd1a42a3c3c8fcfff3a5aec06e3",
+    "population": "Rows with valid essential fields; quarantine excluded from both policies",
+    "flag": {
+      "rows": 1067371,
+      "signed_line_amount_total": "19287250.568"
+    },
+    "remove": {
+      "rows": 1033036,
+      "signed_line_amount_total": "18855533.698"
+    },
+    "duplicate_rows_after_first": 34335,
+    "difference_signed_line_amount": "431716.870",
+    "note": "These are signed line amounts, not final revenue; repeated rows may be legitimate."
+  },
+  "quality_indicators": {
+    "data_retention": {
+      "numerator": 1067371,
+      "denominator": 1067371,
+      "percentage": "100.00",
+      "definition": "Retained processed rows / raw rows"
+    },
+    "missing_description_recovery": {
+      "numerator": 3140,
+      "denominator": 4382,
+      "percentage": "71.66",
+      "definition": "Output rows with an imputed description / raw blank descriptions among output positions"
+    },
+    "essential_field_completeness": {
+      "numerator": 1067371,
+      "denominator": 1067371,
+      "percentage": "100.00",
+      "definition": "Processed rows with all essential fields / processed rows"
+    },
+    "valid_date": {
+      "numerator": 1067371,
+      "denominator": 1067371,
+      "percentage": "100.00",
+      "definition": "Raw rows with valid explicit InvoiceDate / raw rows"
+    },
+    "valid_numeric": {
+      "numerator": 1067371,
+      "denominator": 1067371,
+      "percentage": "100.00",
+      "definition": "Raw rows with valid Quantity and Price / raw rows"
+    },
+    "unique_lineage_identifier": {
+      "numerator": 1067371,
+      "denominator": 1067371,
+      "percentage": "100.00",
+      "definition": "Unique output line IDs / all output rows"
+    },
+    "text_normalization_coverage": {
+      "numerator": 247907,
+      "denominator": 247907,
+      "percentage": "100.00",
+      "definition": "Output positions that required source text normalization and no longer require it / output positions that required it"
+    },
+    "duplicate_flag": {
+      "numerator": 34335,
+      "denominator": 1067371,
+      "percentage": "3.22",
+      "definition": "Retained rows flagged as original eight-column repeats / retained rows"
+    },
+    "quantity_outlier": {
+      "numerator": 116489,
+      "denominator": 1067371,
+      "percentage": "10.91",
+      "definition": "Retained rows with quantity IQR flag / retained rows"
+    },
+    "price_outlier": {
+      "numerator": 68105,
+      "denominator": 1067371,
+      "percentage": "6.38",
+      "definition": "Retained rows with price IQR flag / retained rows"
+    },
+    "customer_identification": {
+      "numerator": 824364,
+      "denominator": 1067371,
+      "percentage": "77.23",
+      "definition": "Retained rows with a nonblank pseudonymous customer key / retained rows"
+    },
+    "privacy_transformation": {
+      "numerator": 824364,
+      "denominator": 824364,
+      "percentage": "100.00",
+      "definition": "Output rows with nonblank original customer ID replaced by HMAC / output rows with nonblank original customer ID"
+    }
+  },
+  "text_quality": {
+    "raw_rows_requiring_normalization": 247907,
+    "processed_rows_requiring_normalization": 0
+  },
+  "privacy": {
+    "distinct_pseudonymous_customers": 5942,
+    "original_customer_id_column_absent": true
+  },
+  "processed_column_count": 25,
+  "validation_results": {
+    "source_checksums_match": true,
+    "output_checksums_match_cleaning_run": true,
+    "lineage_unique": true,
+    "source_positions_reconciled": true,
+    "raw_invalid_dates": 0,
+    "raw_invalid_numeric_rows": 0,
+    "raw_invalid_essential_rows": 0
+  },
+  "cleaning_execution_duration_seconds": 124.947,
+  "audit_execution_duration_seconds": 98.15,
+  "remaining_limitations": [
+    "Source workbook provenance cannot be independently confirmed without a publisher checksum.",
+    "Exact repeated source rows may be legitimate transactions.",
+    "Description recovery depends on a conservative observed mapping and may not establish historical truth.",
+    "Missing customer IDs and IQR outliers are intentionally retained.",
+    "HMAC pseudonymization does not guarantee anonymity.",
+    "Signed line amount is not final revenue."
+  ],
+  "overall_audit_status": "passed"
+}

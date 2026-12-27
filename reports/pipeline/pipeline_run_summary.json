@@ -1,0 +1,277 @@
+{
+  "pipeline_run_id": "81eced1bd81c47ed9e26beb155b723d3",
+  "status": "completed",
+  "started_at_utc": "2026-12-19T02:16:42.393262+00:00",
+  "completed_at_utc": "2026-12-19T02:17:03.127060+00:00",
+  "duration_seconds": 20.732,
+  "stages": [
+    {
+      "key": "environment",
+      "title": "Environment validation",
+      "order": 1,
+      "status": "completed",
+      "started_at_utc": "2026-12-19T02:16:42.396285+00:00",
+      "completed_at_utc": "2026-12-19T02:16:43.440080+00:00",
+      "duration_seconds": 1.044,
+      "input_artifacts": {},
+      "output_artifacts": {},
+      "component_run_id": null,
+      "validation": "passed",
+      "failure_type": null
+    },
+    {
+      "key": "acquisition",
+      "title": "Dataset acquisition and conversion",
+      "order": 2,
+      "status": "reused",
+      "started_at_utc": "2026-12-19T02:16:43.440548+00:00",
+      "completed_at_utc": "2026-12-19T02:16:44.038121+00:00",
+      "duration_seconds": 0.598,
+      "input_artifacts": {
+        "source_sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980"
+      },
+      "output_artifacts": {
+        "data/raw/online_retail_II.xlsx": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+        "data/raw/online_retail_ii.csv": "05086ff204eaa3333090a82e6a02cd3eee881ebbb0264eff4a8730cdf81b3dd1",
+        "reports/quality/dataset_metadata.json": "c96257d9f8ae67f7d9fa7e5fecec45e31eb80ac56728b24b82615f95c243f7be"
+      },
+      "component_run_id": "05086ff204eaa3333090a82e6a02cd3eee881ebbb0264eff4a8730cdf81b3dd1",
+      "validation": "passed",
+      "failure_type": null
+    },
+    {
+      "key": "raw_validation",
+      "title": "Raw dataset validation",
+      "order": 3,
+      "status": "completed",
+      "started_at_utc": "2026-12-19T02:16:44.038290+00:00",
+      "completed_at_utc": "2026-12-19T02:16:46.136247+00:00",
+      "duration_seconds": 2.098,
+      "input_artifacts": {
+        "data/raw/online_retail_ii.csv": "05086ff204eaa3333090a82e6a02cd3eee881ebbb0264eff4a8730cdf81b3dd1"
+      },
+      "output_artifacts": {
+        "validated_csv_sha256": "05086ff204eaa3333090a82e6a02cd3eee881ebbb0264eff4a8730cdf81b3dd1"
+      },
+      "component_run_id": null,
+      "validation": "passed",
+      "failure_type": null
+    },
+    {
+      "key": "profiling",
+      "title": "Raw data profiling",
+      "order": 4,
+      "status": "reused",
+      "started_at_utc": "2026-12-19T02:16:46.136903+00:00",
+      "completed_at_utc": "2026-12-19T02:16:46.897086+00:00",
+      "duration_seconds": 0.76,
+      "input_artifacts": {
+        "data/raw/online_retail_ii.csv": "05086ff204eaa3333090a82e6a02cd3eee881ebbb0264eff4a8730cdf81b3dd1",
+        "reports/quality/dataset_metadata.json": "c96257d9f8ae67f7d9fa7e5fecec45e31eb80ac56728b24b82615f95c243f7be"
+      },
+      "output_artifacts": {
+        "reports/quality/quality_profile.json": "910c89fefab99179abfdc1a44df96557c2f370693215f77225b6840ca498cfdb",
+        "reports/quality/quality_profile.md": "17a572167cb55e8337e1e770820765ac2d8c8e806dc304c66eb9e7efafcef0be",
+        "docs/DATA_QUALITY_ASSESSMENT.md": "2be5907d0d74c8cd78e3dd5e6003c898cf7b918db8716090d63bd479704cf9e9",
+        "reports/charts/profiling/01_missing_value_percentages.png": "4e04111db8e0fe10a1d56b0f2c16fc63c400700d9a86dfe387b80233f4b36636",
+        "reports/charts/profiling/02_quantity_distribution.png": "73b3ab2c85b97c3d1dc048afb0e41cfd6f71d81745b12e0cd665d46bb51c39b6",
+        "reports/charts/profiling/03_price_distribution.png": "ecc077121a1d3840a47f62840fb6023954591979384077a575a966c895fe405a",
+        "reports/charts/profiling/04_quantity_iqr_boxplot.png": "ed120a55dd724bad684eca3bef0e780e1c8b8351f9582f170b9e9526fb49c2c6",
+        "reports/charts/profiling/05_price_iqr_boxplot.png": "68914981603372c7c4de6d1fbc638d1641ba2278c14323d1b93e090964e7e3ec",
+        "reports/charts/profiling/06_monthly_transaction_volume.png": "5b6a19a5618e6b1aef93c251230f9abc06d78b7ff965b6430e65ace94952e14c",
+        "reports/charts/profiling/07_top_ten_countries.png": "fd608d75f17c45bd479bc6419abbaa7d411ed19c9157018243cd024b74ba7744",
+        "reports/charts/profiling/08_hourly_transaction_activity.png": "55b46d8fd6fd70af962103f48d9a8439ba6a68308a0d070fbbb9f47b729b588c"
+      },
+      "component_run_id": "910c89fefab99179abfdc1a44df96557c2f370693215f77225b6840ca498cfdb",
+      "validation": "passed",
+      "failure_type": null
+    },
+    {
+      "key": "cleaning",
+      "title": "Data cleaning",
+      "order": 5,
+      "status": "reused",
+      "started_at_utc": "2026-12-19T02:16:46.897236+00:00",
+      "completed_at_utc": "2026-12-19T02:16:48.616410+00:00",
+      "duration_seconds": 1.719,
+      "input_artifacts": {
+        "data/raw/online_retail_ii.csv": "05086ff204eaa3333090a82e6a02cd3eee881ebbb0264eff4a8730cdf81b3dd1",
+        "reports/quality/quality_profile.json": "910c89fefab99179abfdc1a44df96557c2f370693215f77225b6840ca498cfdb"
+      },
+      "output_artifacts": {
+        "data/processed/cleaned_retail.csv": "b5c671438fad29b3c877e2d5a8374c6841129c3b37eb346abd2dbe4f9c810c0f",
+        "data/rejected/quarantined_retail.csv": "5b5772734f5fb5454f4d3503a3fa240dbb758cd1a42a3c3c8fcfff3a5aec06e3",
+        "reports/quality/cleaning_operations.json": "24b43f68af59b91cf30ee1fcad347a16114b3c7509791c6b91beec08ff53920d",
+        "reports/quality/duplicate_policy_comparison.json": "a96a7466c6ff84fadf353e70691f5bcea698d283ab26ffc3dbf2ef69a9807ee6"
+      },
+      "component_run_id": "8c6dc4f975224a61ab8b742d7b34f5f1",
+      "validation": "passed",
+      "failure_type": null
+    },
+    {
+      "key": "audit",
+      "title": "Independent cleaning audit",
+      "order": 6,
+      "status": "reused",
+      "started_at_utc": "2026-12-19T02:16:48.616566+00:00",
+      "completed_at_utc": "2026-12-19T02:16:50.926501+00:00",
+      "duration_seconds": 2.31,
+      "input_artifacts": {
+        "data/raw/online_retail_ii.csv": "05086ff204eaa3333090a82e6a02cd3eee881ebbb0264eff4a8730cdf81b3dd1",
+        "data/processed/cleaned_retail.csv": "b5c671438fad29b3c877e2d5a8374c6841129c3b37eb346abd2dbe4f9c810c0f",
+        "data/rejected/quarantined_retail.csv": "5b5772734f5fb5454f4d3503a3fa240dbb758cd1a42a3c3c8fcfff3a5aec06e3",
+        "reports/quality/cleaning_operations.json": "24b43f68af59b91cf30ee1fcad347a16114b3c7509791c6b91beec08ff53920d"
+      },
+      "output_artifacts": {
+        "reports/quality/cleaning_summary.json": "b97780520c62a12dccaf56bfb7c5d297857e61462307f8a7a6345e50fcea4bee",
+        "reports/quality/cleaning_log.csv": "dec395a6ff0915ed50cf8dfddd269b4514e79e5582348f964ef039f1f1e14653",
+        "reports/quality/cleaned_profile.json": "7e624eb357056f8acf52354a4a2c5f44c595f9b1f648876bc6f5ffcf7ece022d",
+        "reports/quality/before_after_comparison.csv": "da43a61467ee00c9fec19b13faa84d1e2d3b7d44bfeb909ce4e524d13efc9f7a",
+        "reports/quality/data_quality_report.md": "fddae2bf4008cdd8e9cc50251678c252e2b012f53970998dba5391c4b24297ec"
+      },
+      "component_run_id": "c8a0b6754f5d4166a7e47520d9c5b66b",
+      "validation": "passed",
+      "failure_type": null
+    },
+    {
+      "key": "database_setup",
+      "title": "PostgreSQL infrastructure",
+      "order": 7,
+      "status": "reused",
+      "started_at_utc": "2026-12-19T02:16:50.926592+00:00",
+      "completed_at_utc": "2026-12-19T02:16:52.336063+00:00",
+      "duration_seconds": 1.409,
+      "input_artifacts": {},
+      "output_artifacts": {},
+      "component_run_id": null,
+      "validation": "passed",
+      "failure_type": null
+    },
+    {
+      "key": "database_load",
+      "title": "Transactional database loading",
+      "order": 8,
+      "status": "reused",
+      "started_at_utc": "2026-12-19T02:16:52.336229+00:00",
+      "completed_at_utc": "2026-12-19T02:16:55.212940+00:00",
+      "duration_seconds": 2.877,
+      "input_artifacts": {
+        "data/processed/cleaned_retail.csv": "b5c671438fad29b3c877e2d5a8374c6841129c3b37eb346abd2dbe4f9c810c0f",
+        "reports/quality/cleaning_summary.json": "b97780520c62a12dccaf56bfb7c5d297857e61462307f8a7a6345e50fcea4bee"
+      },
+      "output_artifacts": {
+        "reports/quality/database_load_summary.json": "002e39cdeeea44ef741869c024bf50cb012ecc5c4de0676d93f44de599c9c546",
+        "reports/quality/database_reconciliation.json": "074a0ffc97befb0588a6296033d4a23cfa6af6606783ab2d1dce8e2dad467db0",
+        "reports/quality/database_load_report.md": "5bd8a60776efe68782fc48798de60e7af4975d2dd8bbfeb343fe4d9a3a36f3a9"
+      },
+      "component_run_id": "a1b577f3bd804d29abb4c80ea076380f",
+      "validation": "passed",
+      "failure_type": null
+    },
+    {
+      "key": "analysis",
+      "title": "SQL business analytics",
+      "order": 9,
+      "status": "reused",
+      "started_at_utc": "2026-12-19T02:16:55.213299+00:00",
+      "completed_at_utc": "2026-12-19T02:16:57.800510+00:00",
+      "duration_seconds": 2.587,
+      "input_artifacts": {
+        "reports/quality/database_load_summary.json": "002e39cdeeea44ef741869c024bf50cb012ecc5c4de0676d93f44de599c9c546",
+        "data/processed/cleaned_retail.csv": "b5c671438fad29b3c877e2d5a8374c6841129c3b37eb346abd2dbe4f9c810c0f"
+      },
+      "output_artifacts": {
+        "reports/analysis/analysis_summary.json": "6982620174633c6bde153c8166f844ab7caa0ef43cbda894240ab6cb426c6b7f",
+        "reports/analysis/sql_findings.md": "63b4d60919cf6fa2352a7cb89d1b821acd3d3bf4f113eb0b28c88882f9c13fd0",
+        "reports/analysis/monthly_sales_performance.csv": "2bd0897057630200bb28846acd7c9af8002128a06492f7bc88f57ac5b8a1a039",
+        "reports/analysis/country_performance.csv": "cb07a957e7d40e0626c142cd9e23420c0d0078e025096c5f69c9c4f2201d03d2",
+        "reports/analysis/product_performance.csv": "461abfab292d88870f7773958f6e2d954f9f7339d7430bc84d21fece94552a08",
+        "reports/analysis/customer_contribution_summary.csv": "43aed5f6e83e91ccc052ad75757764e9c4cfeaa82e2840e0aed3299cbc236d24",
+        "reports/analysis/monthly_growth.csv": "04e567c3d782ff7d4a456b19a5deedc875f516719accb988772c470d0cb321a0",
+        "reports/analysis/product_cancellation_analysis.csv": "d3dabd6939c760df21d1e133f1ff19a0174d9408c1c8d70e0d41532257e565a0",
+        "reports/analysis/customer_rfm_segments.csv": "51c28a606e8510025ff7aee7dba4015a1777f0f8d79d1bda5d94a8899f512304",
+        "reports/analysis/product_sales_concentration.csv": "b4252c21cfe92ead7239532699bc9147b638a57ac4fe36c4c12671b09bd45f18"
+      },
+      "component_run_id": "6982620174633c6bde153c8166f844ab7caa0ef43cbda894240ab6cb426c6b7f",
+      "validation": "passed",
+      "failure_type": null
+    },
+    {
+      "key": "visualization",
+      "title": "Visualization and executive reporting",
+      "order": 10,
+      "status": "reused",
+      "started_at_utc": "2026-12-19T02:16:57.800662+00:00",
+      "completed_at_utc": "2026-12-19T02:16:57.916847+00:00",
+      "duration_seconds": 0.116,
+      "input_artifacts": {
+        "reports/analysis/analysis_summary.json": "6982620174633c6bde153c8166f844ab7caa0ef43cbda894240ab6cb426c6b7f",
+        "reports/analysis/monthly_sales_performance.csv": "2bd0897057630200bb28846acd7c9af8002128a06492f7bc88f57ac5b8a1a039",
+        "reports/analysis/country_performance.csv": "cb07a957e7d40e0626c142cd9e23420c0d0078e025096c5f69c9c4f2201d03d2",
+        "reports/analysis/product_performance.csv": "461abfab292d88870f7773958f6e2d954f9f7339d7430bc84d21fece94552a08",
+        "reports/analysis/customer_contribution_summary.csv": "43aed5f6e83e91ccc052ad75757764e9c4cfeaa82e2840e0aed3299cbc236d24",
+        "reports/analysis/monthly_growth.csv": "04e567c3d782ff7d4a456b19a5deedc875f516719accb988772c470d0cb321a0",
+        "reports/analysis/product_cancellation_analysis.csv": "d3dabd6939c760df21d1e133f1ff19a0174d9408c1c8d70e0d41532257e565a0",
+        "reports/analysis/customer_rfm_segments.csv": "51c28a606e8510025ff7aee7dba4015a1777f0f8d79d1bda5d94a8899f512304",
+        "reports/analysis/product_sales_concentration.csv": "b4252c21cfe92ead7239532699bc9147b638a57ac4fe36c4c12671b09bd45f18"
+      },
+      "output_artifacts": {
+        "reports/charts/visualization_manifest.json": "6143b767ad680f4ee0374d9129ababb2d1eafcf8963d28ad9db4080287ad9f99",
+        "reports/analysis/executive_findings.md": "ce46b1286c2f01638b9b78e8e75a0d0c98e2a3041273fbda1540c4d28a5b872b",
+        "reports/analysis/executive_findings.pdf": "717f8ff8d3afd595792721394a676cf0800f922c078703da961998e7519fc89e",
+        "reports/charts/monthly_sales_performance.png": "60990329bad955ea9d968157f28558fb9ffa17912ee912ee4d4fed3c306e335e",
+        "reports/charts/monthly_sales_performance.svg": "2a99d216e72eab4aaf220d78a400484177b0fe1729325afdf38732cce0af40ad",
+        "reports/charts/top_10_product_performance.png": "6a844d06618bec332a33407b706953ce56723482965d6d40442de1a2ca201ee1",
+        "reports/charts/top_10_product_performance.svg": "b826dba8b56dfb5f564261a9160acd958ff3b5f73fd9bce68e1e52415376fe9f",
+        "reports/charts/product_sales_concentration.png": "75fb067b12f1752a23c4e60849691f45850687204a8eb14fdd21f06f7cc8b5c1",
+        "reports/charts/product_sales_concentration.svg": "08a91de4bc8ae6d825826aa61c93caa4a1eee259e5baf9c89aeeb0beeb6e8e7b"
+      },
+      "component_run_id": "c4e8c1be1e154862b9f4e40e1be33df9",
+      "validation": "passed",
+      "failure_type": null
+    },
+    {
+      "key": "final_verification",
+      "title": "Final artifact verification",
+      "order": 11,
+      "status": "completed",
+      "started_at_utc": "2026-12-19T02:16:57.917013+00:00",
+      "completed_at_utc": "2026-12-19T02:17:03.126813+00:00",
+      "duration_seconds": 5.21,
+      "input_artifacts": {},
+      "output_artifacts": {},
+      "component_run_id": null,
+      "validation": "passed",
+      "failure_type": null
+    }
+  ],
+  "component_run_ids": {
+    "acquisition": "05086ff204eaa3333090a82e6a02cd3eee881ebbb0264eff4a8730cdf81b3dd1",
+    "profiling": "910c89fefab99179abfdc1a44df96557c2f370693215f77225b6840ca498cfdb",
+    "cleaning": "8c6dc4f975224a61ab8b742d7b34f5f1",
+    "audit": "c8a0b6754f5d4166a7e47520d9c5b66b",
+    "database_load": "a1b577f3bd804d29abb4c80ea076380f",
+    "analysis": "6982620174633c6bde153c8166f844ab7caa0ef43cbda894240ab6cb426c6b7f",
+    "visualization": "c4e8c1be1e154862b9f4e40e1be33df9"
+  },
+  "source_sha256": "05086ff204eaa3333090a82e6a02cd3eee881ebbb0264eff4a8730cdf81b3dd1",
+  "processed_sha256": "b5c671438fad29b3c877e2d5a8374c6841129c3b37eb346abd2dbe4f9c810c0f",
+  "database_loading_run_id": "a1b577f3bd804d29abb4c80ea076380f",
+  "input_record_count": 1067371,
+  "processed_record_count": 1067371,
+  "loaded_record_count": 1067371,
+  "retention_percentage": "100.00",
+  "financial_reconciliation_status": "passed",
+  "sql_analytical_query_count": 8,
+  "chart_count": 3,
+  "executive_report_available": true,
+  "artifact_validation_status": "passed",
+  "remaining_limitations": [],
+  "failure_type": null,
+  "presentation_refresh": {
+    "currency": "GBP",
+    "at_utc": "2026-12-20T02:20:41.349235+00:00",
+    "prior_visualization_run_id": "41c9aa2933e7489fb6ebcc188d4a1e6c",
+    "scope": "Presentation only. Original pipeline timings retained."
+  }
+}

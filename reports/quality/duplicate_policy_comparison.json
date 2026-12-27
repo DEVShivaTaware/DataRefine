@@ -1,0 +1,18 @@
+{
+  "cleaning_run_id": "8c6dc4f975224a61ab8b742d7b34f5f1",
+  "source_sha256": "05086ff204eaa3333090a82e6a02cd3eee881ebbb0264eff4a8730cdf81b3dd1",
+  "processed_sha256": "b5c671438fad29b3c877e2d5a8374c6841129c3b37eb346abd2dbe4f9c810c0f",
+  "rejected_sha256": "5b5772734f5fb5454f4d3503a3fa240dbb758cd1a42a3c3c8fcfff3a5aec06e3",
+  "population": "Rows with valid essential fields; quarantine excluded from both policies",
+  "flag": {
+    "rows": 1067371,
+    "signed_line_amount_total": "19287250.568"
+  },
+  "remove": {
+    "rows": 1033036,
+    "signed_line_amount_total": "18855533.698"
+  },
+  "duplicate_rows_after_first": 34335,
+  "difference_signed_line_amount": "431716.870",
+  "note": "These are signed line amounts, not final revenue; repeated rows may be legitimate."
+}

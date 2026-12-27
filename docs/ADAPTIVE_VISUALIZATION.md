@@ -1,0 +1,7 @@
+# Adaptive chart workspace
+
+Open Overview or Data Profiling. Select a chart, X and optional Y fields, aggregation and date grouping. Draw previews the selection. Save chart keeps one preferred specification per dataset. An exact X filter compares the canonical processed string. Source missingness, exact repeats and the cleaning comparison ignore axis filters. Reprocessing recomputes compatible charts. A selection that no longer has sufficient data falls back to missingness.
+
+Histograms use up to 15 equal-width bins, left closed with a closed final endpoint. The box plot shows observed inner whiskers and interpolated quartiles. Frequency charts show the 15 largest groups by record count. Time charts show up to 60 chronological year, month or day groups. Means and sums omit missing Y. Only approved additive columns support sums. The processed sample size and group limits appear alongside the plot. Charts convert exact numerical values to JavaScript numbers for presentation only.
+
+Scatter uses a deterministic stride to show at most 500 complete pairs. The two-column Pearson heatmap uses all complete pairs for the selected measures. It requires at least three pairs and nonzero variation. Pairwise deletion can bias results and association does not establish causation. Identifiers and protected fields cannot become numerical axes. Chart configuration uses fixed operations with no executable expressions. The desktop uses its bundled ECharts renderer, a single generic chart surface and the current reduced-motion preference.

@@ -1,0 +1,201 @@
+{
+  "assessment_date": "2026-12-19",
+  "scope": [
+    "source and tests",
+    "SQL migrations and analytical queries",
+    "Docker Compose and local PostgreSQL roles",
+    "dependencies and installed environment",
+    "configuration and secrets",
+    "notebooks and generated reports",
+    "raw and processed identity",
+    "isolated cold reproducibility"
+  ],
+  "findings": [
+    {
+      "severity": "medium",
+      "finding": "Virtual environment pip 26.0.1 had four distinct OSV advisories",
+      "evidence": "Installed environment; PYSEC-2026-2875, PYSEC-2026-2876, PYSEC-2026-196, PYSEC-2026-3721",
+      "remediation": "Updated only .venv pip to 26.3.1",
+      "verification": "OSV repeat audit: 131 packages, zero known advisories",
+      "status": "remediated"
+    },
+    {
+      "severity": "medium",
+      "finding": "Pipeline error classes and source identity guards were incomplete",
+      "evidence": "src/datarefine/pipeline.py; initial regression failures",
+      "remediation": "Restored errors, lock handling, metadata and source replacement checks",
+      "verification": "Final tests, dry run, and warm execution passed",
+      "status": "remediated"
+    },
+    {
+      "severity": "medium",
+      "finding": "Cleaning pair publication could leave mixed generations",
+      "evidence": "src/datarefine/cleaning/pipeline.py",
+      "remediation": "Added backup and rollback for both outputs",
+      "verification": "Injected rename failure test preserved previous pair",
+      "status": "remediated"
+    },
+    {
+      "severity": "medium",
+      "finding": "Analysis reports could publish a partial set",
+      "evidence": "src/datarefine/analysis/reporting.py",
+      "remediation": "Staged outputs with backup and restore",
+      "verification": "Injected publish failure test preserved previous reports",
+      "status": "remediated"
+    },
+    {
+      "severity": "medium",
+      "finding": "Migration path accepted link/junction components",
+      "evidence": "src/datarefine/database/migrations.py",
+      "remediation": "Reject symlink and junction components",
+      "verification": "Actual Windows junction test passed; real symlink test skipped",
+      "status": "remediated"
+    },
+    {
+      "severity": "low",
+      "finding": "Input and artifact readers needed explicit link component rejection",
+      "evidence": "validation.py, audit.py, load_validation.py, pipeline_state.py, visualization.py",
+      "remediation": "Added component checks before file use",
+      "verification": "Traversal, drive, UNC, and junction tests passed",
+      "status": "remediated"
+    }
+  ],
+  "findings_by_severity": {
+    "critical": 0,
+    "high": 0,
+    "medium": 5,
+    "low": 1,
+    "informational": 0
+  },
+  "unresolved_confirmed_critical_or_high": 0,
+  "dependency_audit": {
+    "service": "OSV",
+    "pypi_service_attempt": "timed_out",
+    "initial_affected_package": "pip",
+    "initial_version": "26.0.1",
+    "initial_distinct_advisories": [
+      "PYSEC-2026-2875",
+      "PYSEC-2026-2876",
+      "PYSEC-2026-196",
+      "PYSEC-2026-3721"
+    ],
+    "current_version": "26.3.1",
+    "installed_distributions": 131,
+    "current_known_vulnerabilities": 0,
+    "container_image_scan": "unverified_docker_id_login_required",
+    "initial_confirmed_advisories": [
+      {
+        "package": "pip",
+        "installed_version": "26.0.1",
+        "advisory_id": "PYSEC-2026-2875",
+        "severity": "medium",
+        "fixed_version": "26.1",
+        "affected_functionality": "environment setup and dependency installation; not normal ETL execution",
+        "remediation": "updated pip in .venv to 26.3.1",
+        "status": "remediated"
+      },
+      {
+        "package": "pip",
+        "installed_version": "26.0.1",
+        "advisory_id": "PYSEC-2026-2876",
+        "severity": "medium",
+        "fixed_version": "26.1",
+        "affected_functionality": "environment setup and dependency installation; not normal ETL execution",
+        "remediation": "updated pip in .venv to 26.3.1",
+        "status": "remediated"
+      },
+      {
+        "package": "pip",
+        "installed_version": "26.0.1",
+        "advisory_id": "PYSEC-2026-196",
+        "severity": "medium",
+        "fixed_version": "26.1.2",
+        "affected_functionality": "environment setup and dependency installation; not normal ETL execution",
+        "remediation": "updated pip in .venv to 26.3.1",
+        "status": "remediated"
+      },
+      {
+        "package": "pip",
+        "installed_version": "26.0.1",
+        "advisory_id": "PYSEC-2026-3721",
+        "severity": "medium",
+        "fixed_version": "26.2",
+        "affected_functionality": "environment setup and dependency installation; not normal ETL execution",
+        "remediation": "updated pip in .venv to 26.3.1",
+        "status": "remediated"
+      }
+    ]
+  },
+  "verification": {
+    "passed": [
+      "final pytest, Ruff, pip check, compileall",
+      "doctor, dry run, status",
+      "production schema, roles, counts and exact signed amount",
+      "source and processed checksums",
+      "SQL allowlist, parameters, isolated role permission tests",
+      "CSV text formula escaping",
+      "junction traversal rejection",
+      "separate-process lock test",
+      "isolated cold run and cleanup",
+      "53 public-intended files and 11 local logs had zero configured-secret matches",
+      "original customer identifiers absent from processed and rejected schemas",
+      "aggregate pseudonym scan zero in public-intended artifacts",
+      "localhost-only healthy unprivileged PostgreSQL container"
+    ],
+    "failed": [],
+    "skipped": [
+      "two real symlink creation tests: Windows host restriction"
+    ],
+    "unverified": [
+      "Docker Scout image scan requires sign-in",
+      "local file time-of-check/time-of-use resistance under adversarial concurrent writes",
+      "immutable image digest pinning"
+    ]
+  },
+  "test_counts": {
+    "passed": 118,
+    "failed": 0,
+    "skipped": 2,
+    "duration_seconds": 35.96,
+    "skip_reasons": [
+      "Windows host denied symlink creation in acquisition test",
+      "Windows host denied symlink creation in path-security test"
+    ]
+  },
+  "coverage": {
+    "statements": 3367,
+    "covered_statements": 2799,
+    "statement_percent": 83.13,
+    "branches": 1070,
+    "covered_branches": 704,
+    "branch_percent": 65.79,
+    "combined_tool_percent": 78.95
+  },
+  "cold_run_seconds": 661.123,
+  "cold_run_target_30_minutes_met": true,
+  "warm_run_seconds": 20.732,
+  "production_preservation": {
+    "source_sha256": true,
+    "workbook_sha256": true,
+    "processed_sha256": true,
+    "database_run_id": true,
+    "transaction_rows": true,
+    "signed_line_amount": true,
+    "secrets_unchanged": true,
+    "postgres_healthy": true
+  },
+  "remaining_limitations": [
+    "Pseudonymization is not anonymization",
+    "Test-only statement coverage below 85 percent",
+    "Real Windows symlink behavior untested on this host",
+    "Container vulnerability scan unavailable without Docker ID login",
+    "Release image tag is not a digest",
+    "Trusted local workspace required to limit file replacement races"
+  ],
+  "publication_readiness": {
+    "sensitive_files_git_ignored": true,
+    "repository_committed": false,
+    "pushed": false,
+    "notebook_and_aggregate_artifact_secret_scan": "passed"
+  }
+}

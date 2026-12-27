@@ -1,0 +1,4 @@
+contribution_band,customer_count,first_rank,last_rank,gross_candidate_sales,cancellation_value,net_candidate_sales,qualifying_purchase_invoices,average_order_value,earliest_first_purchase_date,latest_recent_purchase_date,customer_gross_contribution_pct
+top_1_pct,59,1,59,5563838.800,550452.710,5013386.090,4701,1183.5436715592427143,2009-12-01,2011-12-09,32.0195828142296773
+next_9_pct,527,60,586,5529805.770,238034.100,5291771.670,11004,502.5268784078516903,2009-12-01,2011-12-09,31.8237246196133698
+remaining_90_pct,5266,587,5852,6282717.990,183428.530,6099289.460,20888,300.7812136154729989,2009-12-01,2011-12-09,36.1566925661569529

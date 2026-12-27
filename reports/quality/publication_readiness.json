@@ -1,0 +1,151 @@
+{
+  "assessment_date": "2026-12-19",
+  "phase": "GitHub documentation, CI, and portfolio publication preparation",
+  "documentation": {
+    "readme": "prepared",
+    "mermaid_diagrams": 2,
+    "portfolio": "prepared",
+    "contributing": "prepared",
+    "security_policy": "prepared",
+    "changelog": "v1.0.0 unreleased",
+    "relative_links": "passed",
+    "mit_license": "approved and added"
+  },
+  "ci": {
+    "workflow": "prepared and parsed locally",
+    "jobs": [
+      "python-quality",
+      "postgres-integration",
+      "dependency-audit"
+    ],
+    "action_pins": [
+      "checkout v7.0.1",
+      "setup-python v7.1.0"
+    ],
+    "local_quality_subset": "98 passed, 2 skipped",
+    "local_full_suite": "118 passed, 2 skipped",
+    "remote_execution": "unverified; no remote repository exists",
+    "linux_portability": "unverified on remote runner"
+  },
+  "dependency_maintenance": {
+    "dependabot": "monthly pip, GitHub Actions, and Docker update PRs",
+    "auto_merge": false
+  },
+  "local_verification": {
+    "pytest_passed": 118,
+    "pytest_failed": 0,
+    "pytest_skipped": 2,
+    "pytest_statement_coverage_percent": 83.13,
+    "pytest_branch_coverage_percent": 65.79,
+    "ruff": "passed",
+    "compileall": "passed",
+    "pip_check": "passed",
+    "pip_audit_osv": "no known vulnerabilities found",
+    "doctor": "passed",
+    "dry_run": "passed",
+    "status": "passed; executive report current",
+    "production_transaction_rows": 1067371,
+    "production_signed_line_amount": "19287250.568",
+    "source_and_processed_checksums": "matched approved reconciliation metadata",
+    "production_schema_and_roles": "passed"
+  },
+  "repository": {
+    "branch": "master (unborn)",
+    "tracked_files": 0,
+    "staged_files": 0,
+    "remote_configured": false,
+    "candidate_file_count": 173,
+    "candidate_bytes": 5150696,
+    "largest_candidate_files": [
+      {
+        "path": "notebooks/03_business_analysis.ipynb",
+        "bytes": 1337375
+      },
+      {
+        "path": "notebooks/01_data_profiling.ipynb",
+        "bytes": 524229
+      },
+      {
+        "path": "reports/analysis/product_sales_concentration.csv",
+        "bytes": 442105
+      },
+      {
+        "path": "reports/charts/monthly_sales_performance.png",
+        "bytes": 404069
+      },
+      {
+        "path": "reports/analysis/product_performance.csv",
+        "bytes": 320793
+      }
+    ],
+    "large_ignored_files": [
+      {
+        "path": "data/processed/cleaned_retail.csv",
+        "bytes": 324251518
+      },
+      {
+        "path": "data/raw/online_retail_ii.csv",
+        "bytes": 93181428
+      },
+      {
+        "path": "data/raw/online_retail_II.xlsx",
+        "bytes": 45622278
+      }
+    ],
+    "git_lfs_required": false
+  },
+  "privacy": {
+    "candidate_files_scanned_before_this_report": 171,
+    "configured_secret_matches": 0,
+    "customer_pseudonym_matches": 0,
+    "private_machine_path_matches": 0,
+    "notebooks_reviewed": 3,
+    "notebook_error_outputs": 0,
+    "notebook_row_level_customer_outputs": 0,
+    "dataset_files_ignored": true
+  },
+  "dataset": {
+    "citation": "Chen, D. (2012). Online Retail II [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5CG6D",
+    "license": "CC BY 4.0",
+    "source_url": "https://archive.ics.uci.edu/dataset/502/online+retail+ii",
+    "dataset_redistributed": false
+  },
+  "license": {
+    "source_code": "MIT approved",
+    "spdx_expression": "MIT",
+    "copyright_year": 2026,
+    "copyright_holder": "Shivam Balasaheb Taware",
+    "license_file_created": true,
+    "dataset_license": "CC BY 4.0; separate from source code"
+  },
+  "author": {
+    "public_name": "pending owner input",
+    "profile_links": "optional"
+  },
+  "publication_blockers": [
+    "public author metadata requires owner input",
+    "private vulnerability reporting channel requires owner setup if desired",
+    "repository and default branch do not exist remotely",
+    "remote CI has not run",
+    "staging, commit, push, and release each require approval"
+  ],
+  "files_created_or_modified": [
+    "README.md",
+    "LICENSE",
+    "pyproject.toml",
+    "PROJECT_PLAN.md",
+    ".gitignore",
+    ".github/workflows/ci.yml",
+    ".github/dependabot.yml",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    "CHANGELOG.md",
+    "docs/PORTFOLIO.md",
+    "docs/PUBLICATION_CHECKLIST.md",
+    "docs/TESTING.md",
+    "docs/DATA_DICTIONARY.md",
+    "tests/test_security.py",
+    "tests/test_acquisition.py",
+    "reports/quality/publication_readiness.json"
+  ]
+}
